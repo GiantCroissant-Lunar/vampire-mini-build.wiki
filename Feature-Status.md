@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run 04:30)_
+_Last updated: 2026-03-16 (Shepherd run 05:45)_
 
 ## Core Gameplay
 
@@ -22,7 +22,7 @@ _Last updated: 2026-03-16 (Shepherd run 04:30)_
 | EnemySpawner (periodic spawn) | :white_check_mark: Merged | #154 | GLM |
 | Enemy group + XP drop | :white_check_mark: Merged | #162 | Qwen |
 | Enemy Variants (Bat/Zombie/Skeleton) | :white_check_mark: Merged | #177 | GLM |
-| Boss Enemy (charge attack, HP bar) | :hourglass: In Progress | #179 | — |
+| Boss Enemy (charge attack, HP bar) | :white_check_mark: Merged | #179 | — |
 
 ## Weapon System
 
@@ -34,6 +34,8 @@ _Last updated: 2026-03-16 (Shepherd run 04:30)_
 | Garlic Aura (passive AOE) | :white_check_mark: Merged | #180 | GLM |
 | Holy Water (ground pool) | :hourglass: In Progress | #181 | — |
 | Whip (melee arc) | :white_check_mark: Merged | #182 | Kimi |
+| Lightning Ring (orbiting orbs) | :hourglass: In Progress | #193 | — |
+| Cross Boomerang (returning projectile) | :hourglass: In Progress | #194 | — |
 
 ## Upgrade System
 
@@ -52,6 +54,7 @@ _Last updated: 2026-03-16 (Shepherd run 04:30)_
 | Main scene wiring | :white_check_mark: Merged | #167 | Qwen |
 | Game Over screen | :white_check_mark: Merged | #176 | Kimi |
 | Title screen | :white_check_mark: Merged | #178 | Qwen |
+| Level up (XP threshold → upgrade choice) | :white_check_mark: Merged | #192 | — |
 
 ## Testing & Infrastructure
 
@@ -71,7 +74,7 @@ _Last updated: 2026-03-16 (Shepherd run 04:30)_
 | Screen shake on damage | :white_check_mark: Merged | #184 | GLM |
 | Damage numbers (floating text) | :white_check_mark: Merged | #185 | — |
 | Audio manager (BGM + SFX) | :white_check_mark: Merged | #186 | — |
-| Minimap (player + enemy dots) | :hourglass: In Progress | #191 | — |
+| Minimap (player + enemy dots) | :white_check_mark: Merged | #191 | — |
 
 ## Pickups & Quality of Life
 
@@ -81,12 +84,6 @@ _Last updated: 2026-03-16 (Shepherd run 04:30)_
 | Survival timer HUD | :white_check_mark: Merged | #188 | — |
 | Kill counter + stats tracking | :white_check_mark: Merged | #189 | — |
 | High score persistence | :white_check_mark: Merged | #190 | — |
-
-## Game Systems
-
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| Level up (XP threshold → upgrade choice) | :hourglass: In Progress | #192 | — |
 
 ## Addons
 

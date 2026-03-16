@@ -1,0 +1,65 @@
+# Feature Status
+
+## Core Gameplay
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| PlayerStats resource | :white_check_mark: Merged | #142 | GLM |
+| PlayerController (movement, dash) | :white_check_mark: Merged | #144 | GLM |
+| PlayerHealth (HP, iframes, signals) | :white_check_mark: Merged | #145 | Kimi |
+| PlayerHud (HP bar, dash cooldown) | :white_check_mark: Merged | #146 | Qwen |
+| PlayerLevel (XP, level-up) | :hourglass: Pending | #160 | Retrying |
+
+## Enemy System
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| EnemyStats resource | :white_check_mark: Merged | #151 | GLM |
+| EnemyBase (chase AI, health, flash) | :white_check_mark: Merged | #152 | Qwen |
+| ContactDamage (area damage) | :white_check_mark: Merged | #153 | Kimi |
+| EnemySpawner (periodic spawn) | :white_check_mark: Merged | #154 | GLM |
+| Enemy group + XP drop | :white_check_mark: Merged | #162 | Qwen |
+| Enemy Variants (Bat/Zombie/Skeleton) | :white_check_mark: Merged | #177 | GLM |
+
+## Weapon System
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| WeaponStats resource | :white_check_mark: Merged | #157 | Kimi |
+| Projectile (move, hit, pierce) | :white_check_mark: Merged | #158 | GLM |
+| WeaponBase (auto-target, fire) | :white_check_mark: Merged | #159 | Qwen |
+
+## Upgrade System
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| UpgradeData + EffectType enum | :white_check_mark: Merged | #169 | Kimi |
+| UpgradePool (random selection) | :white_check_mark: Merged | #170 | GLM |
+| UpgradeUI (card selection screen) | :white_check_mark: Merged | #171 | Qwen |
+| UpgradeApplier (apply effects) | :white_check_mark: Merged | #172 | Kimi |
+
+## Game Loop
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| WaveManager + difficulty scaling | :white_check_mark: Merged | #161 | GLM |
+| Main scene wiring | :white_check_mark: Merged | #167 | Qwen |
+| Game Over screen | :white_check_mark: Merged | #176 | Kimi |
+| Title screen | :white_check_mark: Merged | #178 | Qwen |
+
+## Testing & Infrastructure
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| GdUnit4 setup | :white_check_mark: Merged | #148 | GLM |
+| Headless scene verification | :white_check_mark: Merged | #163 | Kimi |
+| Smoke test scene | :white_check_mark: Merged | #165 | Kimi |
+| Gameplay simulation test | :white_check_mark: Merged | #166 | Qwen |
+| GameplayLogger / transcript | :white_check_mark: Merged | #175 | GLM |
+
+## Addons
+
+| Addon | Status | Issues |
+|-------|--------|--------|
+| Phantom Camera | :hourglass: Pending | #149 |
+| GdUnit4 NuGet packages | :white_check_mark: Merged | #148 |

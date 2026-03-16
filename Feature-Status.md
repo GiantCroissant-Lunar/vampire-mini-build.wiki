@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run 07:10)_
+_Last updated: 2026-03-16 (Shepherd run ~07:15)_
 
 ## Core Gameplay
 
@@ -37,7 +37,9 @@ _Last updated: 2026-03-16 (Shepherd run 07:10)_
 | Whip (melee arc) | :white_check_mark: Merged | #182 | Kimi |
 | Lightning Ring (orbiting orbs) | :white_check_mark: Merged | #193 | — |
 | Cross Boomerang (returning projectile) | :white_check_mark: Merged | #194 | — |
-| Fire Bolt (piercing fireball) | :hourglass: Queued | #199 | — |
+| Fire Bolt (piercing fireball) | :white_check_mark: Merged | #199 | GLM |
+| Magic Missile (homing projectile) | :hourglass: Queued | #200 | — |
+| Axe (arcing thrown weapon) | :hourglass: Queued | #201 | — |
 
 ## Upgrade System
 
@@ -57,6 +59,12 @@ _Last updated: 2026-03-16 (Shepherd run 07:10)_
 | Game Over screen | :white_check_mark: Merged | #176 | Kimi |
 | Title screen | :white_check_mark: Merged | #178 | Qwen |
 | Level up (XP threshold → upgrade choice) | :white_check_mark: Merged | #192 | — |
+
+## Passives
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| Health regeneration | :white_check_mark: Merged | #198 | — |
 
 ## Testing & Infrastructure
 
@@ -87,7 +95,6 @@ _Last updated: 2026-03-16 (Shepherd run 07:10)_
 | Survival timer HUD | :white_check_mark: Merged | #188 | — |
 | Kill counter + stats tracking | :white_check_mark: Merged | #189 | — |
 | High score persistence | :white_check_mark: Merged | #190 | — |
-| Health regeneration passive | :hourglass: Queued | #198 | — |
 
 ## Addons
 

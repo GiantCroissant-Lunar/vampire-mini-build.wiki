@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~12:40)_
+_Last updated: 2026-03-16 (Shepherd run ~14:00)_
 
 ## Core Gameplay
 
@@ -48,6 +48,7 @@ _Last updated: 2026-03-16 (Shepherd run ~12:40)_
 | Knife (short-range stab) | ✅ Merged | #208 | GLM |
 | Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
 | Flamethrower (cone continuous damage) | 🔄 Retrying | #227 | GLM retry |
+| Weapon: Chain Lightning (arc between enemies) | 🆕 Queued | #239 | — |
 
 ## Upgrade System
 
@@ -121,6 +122,7 @@ _Last updated: 2026-03-16 (Shepherd run ~12:40)_
 | Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
 | DPS meter (rolling damage display) | 🔄 Retrying | #218 | GLM retry |
 | Bestiary (enemy encyclopedia) | 🔄 Retrying | #230 | GLM retry |
+| UI: Kill feed (scrolling kill log) | 🆕 Queued | #240 | — |
 
 ## Pickups & Quality of Life
 
@@ -146,8 +148,11 @@ _Last updated: 2026-03-16 (Shepherd run ~12:40)_
 | Achievement tracker (milestones) | ✅ Merged | #225 | — |
 | Map: Destructible props (barrels/crates) | ✅ Merged | #226 | — |
 | Boss: Giant Slime (splits on death) | ✅ Merged | #228 | — |
-| System: Daily challenge seed | 🆕 Queued | #233 | — |
-| System: Relic system | 🆕 Queued | #234 | — |
+| System: Daily challenge seed | ✅ Merged | #233 | — |
+| System: Relic system | ✅ Merged | #234 | — |
+| Trail renderer (projectile trails) | ✅ Merged | #232 | — |
+| Bestiary (enemy encyclopedia) | 🔄 Retrying | #230 | GLM retry |
+| System: New Game+ (carry-over passive) | 🆕 Queued | #238 | — |
 
 ## Addons
 
@@ -166,4 +171,5 @@ _Last updated: 2026-03-16 (Shepherd run ~12:40)_
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 13 | 0 | 13 |
 | Wave 4 | Content & depth | 14 | 3 (retrying) | 17 |
-| Wave 5 | Advanced | 3 | 2 new + 0 | 5 |
+| Wave 5 | Advanced | 5 | 3 new queued | 8 |
+| Wave 6 | Extended | 0 | 3 new queued | 3 |

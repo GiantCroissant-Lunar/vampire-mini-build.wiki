@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~14:55)_
+_Last updated: 2026-03-16 (Shepherd run ~22:30 UTC+8)_
 
 ## Core Gameplay
 
@@ -47,8 +47,9 @@ _Last updated: 2026-03-16 (Shepherd run ~14:55)_
 | Bible (orbiting books) | ✅ Merged | #202 | — |
 | Knife (short-range stab) | ✅ Merged | #208 | GLM |
 | Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
-| Flamethrower (cone continuous damage) | 🔄 Retrying | #227 | GLM retry |
-| Weapon: Chain Lightning (arc between enemies) | 🆕 Queued | #239 | — |
+| Flamethrower (cone continuous damage) | ✅ Merged | #227 | — |
+| Chain Lightning (arc between enemies) | ✅ Merged | #239 | — |
+| Saw Blade (slow spinning, DOT) | 🆕 Queued | #256 | — |
 
 ## Upgrade System
 
@@ -69,6 +70,9 @@ _Last updated: 2026-03-16 (Shepherd run ~14:55)_
 | Title screen | ✅ Merged | #178 | Qwen |
 | Level up (XP threshold → upgrade choice) | ✅ Merged | #192 | — |
 | Integration: all systems wired | ✅ Merged | #206 | — |
+| System: Difficulty scaling | ✅ Merged | #235 | — |
+| System: New Game+ (carry-over passive) | ✅ Merged | #238 | — |
+| Run summary screen (kills/dmg/XP/time) | 🆕 Queued | #255 | — |
 
 ## Passives
 
@@ -82,7 +86,7 @@ _Last updated: 2026-03-16 (Shepherd run ~14:55)_
 | Thorns (reflect contact damage) | ✅ Merged | #220 | — |
 | Vampirism (heal on kill) | ✅ Merged | #231 | — |
 
-## VFX & Polish (Wave 3)
+## VFX & Polish (Wave 3+)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
@@ -90,9 +94,10 @@ _Last updated: 2026-03-16 (Shepherd run ~14:55)_
 | Level-up flash | ✅ Merged | #207 | Kimi |
 | Weapon pickup glow | ✅ Merged | #210 | — |
 | VFX: Trail renderer | ✅ Merged | #232 | — |
-| VFX: IFrame flash (sprite flicker on damage) | 🆕 Queued | #243 | — |
+| VFX: Hit freeze (50ms timescale pause) | ✅ Merged | #237 | — |
+| VFX: IFrame flash (sprite flicker) | ✅ Merged | #243 | — |
 
-## Map & Camera (Wave 3)
+## Map & Camera (Wave 3+)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
@@ -121,9 +126,11 @@ _Last updated: 2026-03-16 (Shepherd run ~14:55)_
 | Audio manager (BGM + SFX) | ✅ Merged | #186 | — |
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
 | Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
-| DPS meter (rolling damage display) | 🔄 Retrying | #218 | GLM retry |
-| Bestiary (enemy encyclopedia) | 🔄 Retrying | #230 | GLM retry |
-| UI: Kill feed (scrolling kill log) | 🆕 Queued | #240 | — |
+| DPS meter (rolling damage display) | ✅ Merged | #218 | — |
+| Bestiary (enemy encyclopedia) | ✅ Merged | #230 | — |
+| UI: Kill feed (scrolling kill log) | ✅ Merged | #240 | — |
+| UI: Mini boss health bar | ✅ Merged | #241 | — |
+| UI: Wave announcement banner | ✅ Merged | #236 | — |
 
 ## Pickups & Quality of Life
 
@@ -134,16 +141,16 @@ _Last updated: 2026-03-16 (Shepherd run ~14:55)_
 | Kill counter + stats tracking | ✅ Merged | #189 | — |
 | High score persistence | ✅ Merged | #190 | — |
 | Treasure chests (random weapon/upgrade) | ✅ Merged | #219 | — |
-| System: Magnet item (pull all XP gems) | 🆕 Queued | #242 | — |
+| System: Magnet item (pull all XP gems) | 🔄 Retrying | #242 | GLM |
 
-## Game Feel (Wave 4)
+## Game Feel (Wave 4+)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Combo counter (kill chain XP multiplier) | ✅ Merged | #222 | — |
 | Audio: Hit sound variations (3-4 impacts) | ✅ Merged | #224 | — |
 
-## Advanced Systems (Wave 5)
+## Advanced Systems (Wave 5+)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
@@ -152,9 +159,6 @@ _Last updated: 2026-03-16 (Shepherd run ~14:55)_
 | Boss: Giant Slime (splits on death) | ✅ Merged | #228 | — |
 | System: Daily challenge seed | ✅ Merged | #233 | — |
 | System: Relic system | ✅ Merged | #234 | — |
-| Trail renderer (projectile trails) | ✅ Merged | #232 | — |
-| Bestiary (enemy encyclopedia) | 🔄 Retrying | #230 | GLM retry |
-| System: New Game+ (carry-over passive) | 🆕 Queued | #238 | — |
 
 ## Addons
 
@@ -167,11 +171,12 @@ _Last updated: 2026-03-16 (Shepherd run ~14:55)_
 
 ## Wave Progress Summary
 
-| Wave | Theme | Done | In Queue/Retry | Total |
-|------|-------|------|----------------|-------|
+| Wave | Theme | Done | Active | Total |
+|------|-------|------|--------|-------|
 | Wave 1 | Core systems | 20 | 0 | 20 |
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 13 | 0 | 13 |
-| Wave 4 | Content & depth | 14 | 3 (retrying) | 17 |
-| Wave 5 | Advanced | 5 | 3 new queued | 8 |
-| Wave 6 | Extended | 0 | 6 new queued | 6 |
+| Wave 4 | Content & depth | 17 | 0 | 17 |
+| Wave 5 | Advanced | 9 | 0 | 9 |
+| Wave 6 | Extended | 11 | 1 retrying | 12 |
+| Wave 7 | New features | 0 | 3 queued | 3 |

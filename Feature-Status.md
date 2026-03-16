@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~11:30)_
+_Last updated: 2026-03-16 (Shepherd run ~11:45)_
 
 ## Core Gameplay
 
@@ -119,7 +119,7 @@ _Last updated: 2026-03-16 (Shepherd run ~11:30)_
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
 | Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
 | DPS meter (rolling damage display) | 🔄 In Queue | #218 | — |
-| Bestiary (enemy encyclopedia) | 🔄 In Queue | #230 | — |
+| Bestiary (enemy encyclopedia) | 🔄 Re-triggered | #230 | Qwen→GLM |
 
 ## Pickups & Quality of Life
 

@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~08:15)_
+_Last updated: 2026-03-16 (Shepherd run ~09:55)_
 
 ## Core Gameplay
 
@@ -24,6 +24,9 @@ _Last updated: 2026-03-16 (Shepherd run ~08:15)_
 | Enemy Variants (Bat/Zombie/Skeleton) | ✅ Merged | #177 | GLM |
 | Boss Enemy (charge attack, HP bar) | ✅ Merged | #179 | — |
 | Wave spawner (escalating difficulty) | ✅ Merged | #197 | Qwen |
+| Elite variants (3x HP, 2x XP, glow) | ✅ Merged | #215 | Qwen |
+| Ranged enemy (projectile shooter) | ✅ Merged | #216 | Kimi |
+| Boss: Necromancer (minions, teleport) | ✅ Merged | #217 | GLM |
 
 ## Weapon System
 
@@ -73,6 +76,7 @@ _Last updated: 2026-03-16 (Shepherd run ~08:15)_
 | Movement speed boost | ✅ Merged | #209 | Qwen |
 | Cooldown reduction | 🔄 In Queue | #213 | — |
 | Luck (gem drop + rare upgrade bias) | 🔄 In Queue | #214 | — |
+| Thorns (reflect contact damage) | 🔄 In Queue | #220 | — |
 
 ## VFX & Polish (Wave 3)
 
@@ -109,6 +113,7 @@ _Last updated: 2026-03-16 (Shepherd run ~08:15)_
 | Damage numbers (floating text) | ✅ Merged | #185, #196 | — |
 | Audio manager (BGM + SFX) | ✅ Merged | #186 | — |
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
+| DPS meter (rolling damage display) | 🔄 In Queue | #218 | — |
 
 ## Pickups & Quality of Life
 
@@ -118,6 +123,7 @@ _Last updated: 2026-03-16 (Shepherd run ~08:15)_
 | Survival timer HUD | ✅ Merged | #188 | — |
 | Kill counter + stats tracking | ✅ Merged | #189 | — |
 | High score persistence | ✅ Merged | #190 | — |
+| Treasure chests (random weapon/upgrade) | 🔄 In Queue | #219 | — |
 
 ## Addons
 
@@ -125,3 +131,14 @@ _Last updated: 2026-03-16 (Shepherd run ~08:15)_
 |-------|--------|--------|
 | Phantom Camera | ⏳ Pending | #149 |
 | GdUnit4 NuGet packages | ✅ Merged | #148 |
+
+---
+
+## Wave Progress Summary
+
+| Wave | Theme | Done | In Queue | Total |
+|------|-------|------|----------|-------|
+| Wave 1 | Core systems | 20 | 0 | 20 |
+| Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
+| Wave 3 | Polish & content | 12 | 0 | 12 |
+| Wave 4 | Content & depth | 3 | 7 | 10 |

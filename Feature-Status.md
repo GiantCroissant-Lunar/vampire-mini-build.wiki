@@ -69,8 +69,15 @@ _Last updated: 2026-03-16_
 |--------|--------|--------|-------|
 | Pause menu (ESC toggle) | :white_check_mark: Merged | #183 | Kimi |
 | Screen shake on damage | :white_check_mark: Merged | #184 | GLM |
-| Damage numbers (floating text) | :hourglass: Queued | #185 | — |
-| Audio manager (BGM + SFX) | :hourglass: Queued | #186 | — |
+| Damage numbers (floating text) | :white_check_mark: Merged | #185 | — |
+| Audio manager (BGM + SFX) | :white_check_mark: Merged | #186 | — |
+
+## Pickups & Quality of Life
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| XP gem magnet | :hourglass: Queued | #187 | — |
+| Survival timer HUD | :hourglass: Queued | #188 | — |
 
 ## Addons
 
@@ -83,7 +90,6 @@ _Last updated: 2026-03-16_
 
 | Feature | Priority |
 |---------|----------|
+| Kill counter + stats tracking | Medium |
 | High score persistence | Low |
 | Minimap | Low |
-| Survival timer HUD | Low |
-| Kill counter + stats tracking | Low |

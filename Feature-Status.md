@@ -22,7 +22,7 @@ _Last updated: 2026-03-16_
 | EnemySpawner (periodic spawn) | :white_check_mark: Merged | #154 | GLM |
 | Enemy group + XP drop | :white_check_mark: Merged | #162 | Qwen |
 | Enemy Variants (Bat/Zombie/Skeleton) | :white_check_mark: Merged | #177 | GLM |
-| Boss Enemy (charge attack, HP bar) | :hourglass: Retrying | #179 | Kimi→GLM→Attempt3 |
+| Boss Enemy (charge attack, HP bar) | :hourglass: In Progress | #179 | — |
 
 ## Weapon System
 
@@ -32,7 +32,7 @@ _Last updated: 2026-03-16_
 | Projectile (move, hit, pierce) | :white_check_mark: Merged | #158 | GLM |
 | WeaponBase (auto-target, fire) | :white_check_mark: Merged | #159 | Qwen |
 | Garlic Aura (passive AOE) | :white_check_mark: Merged | #180 | GLM |
-| Holy Water (ground pool) | :hourglass: Retrying | #181 | Qwen→Kimi→Attempt3 |
+| Holy Water (ground pool) | :hourglass: In Progress | #181 | — |
 | Whip (melee arc) | :white_check_mark: Merged | #182 | Kimi |
 
 ## Upgrade System
@@ -76,8 +76,10 @@ _Last updated: 2026-03-16_
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
-| XP gem magnet | :hourglass: Queued | #187 | — |
-| Survival timer HUD | :hourglass: Queued | #188 | — |
+| XP gem magnet | :white_check_mark: Merged | #187 | — |
+| Survival timer HUD | :white_check_mark: Merged | #188 | — |
+| Kill counter + stats tracking | :white_check_mark: Merged | #189 | — |
+| High score persistence | :hourglass: In Progress | #190 | — |
 
 ## Addons
 
@@ -90,6 +92,4 @@ _Last updated: 2026-03-16_
 
 | Feature | Priority |
 |---------|----------|
-| Kill counter + stats tracking | Medium |
-| High score persistence | Low |
 | Minimap | Low |

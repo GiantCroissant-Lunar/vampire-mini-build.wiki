@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~10:10)_
+_Last updated: 2026-03-16 (Shepherd run ~12:40)_
 
 ## Core Gameplay
 
@@ -46,6 +46,7 @@ _Last updated: 2026-03-16 (Shepherd run ~10:10)_
 | Bible (orbiting books) | ✅ Merged | #202 | — |
 | Knife (short-range stab) | ✅ Merged | #208 | GLM |
 | Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
+| Flamethrower (cone continuous damage) | 🔄 Retrying | #227 | GLM retry |
 
 ## Upgrade System
 
@@ -92,6 +93,7 @@ _Last updated: 2026-03-16 (Shepherd run ~10:10)_
 |--------|--------|--------|-------|
 | Arena boundaries (invisible walls) | ✅ Merged | #204 | — |
 | Camera smooth zoom (enemy count) | ✅ Merged | #211 | — |
+| Tilemap background (procedural ground) | ✅ Merged | #223 | — |
 
 ## Testing & Infrastructure
 
@@ -113,8 +115,9 @@ _Last updated: 2026-03-16 (Shepherd run ~10:10)_
 | Damage numbers (floating text) | ✅ Merged | #185, #196 | — |
 | Audio manager (BGM + SFX) | ✅ Merged | #186 | — |
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
-| DPS meter (rolling damage display) | 🔄 In Queue | #218 | — |
-| Weapon inventory bar (cooldown HUD) | 🔄 In Queue | #221 | — |
+| DPS meter (rolling damage display) | 🔄 Retrying | #218 | GLM retry |
+| Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
+| Bestiary (enemy encyclopedia) | 🔄 Retrying | #230 | GLM retry |
 
 ## Pickups & Quality of Life
 
@@ -126,11 +129,25 @@ _Last updated: 2026-03-16 (Shepherd run ~10:10)_
 | High score persistence | ✅ Merged | #190 | — |
 | Treasure chests (random weapon/upgrade) | ✅ Merged | #219 | — |
 
-## Game Feel (Wave 4 continued)
+## Game Feel (Wave 4)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
-| Combo counter (kill chain XP multiplier) | 🔄 In Queue | #222 | — |
+| Combo counter (kill chain XP multiplier) | ✅ Merged | #222 | — |
+| Hit sound variations (3-4 random) | ✅ Merged | #224 | — |
+
+## Advanced Systems (Wave 5)
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| Achievement tracker | ✅ Merged | #225 | — |
+| Map: Destructible props | ✅ Merged | #226 | — |
+| Enemies: Swarm type | ✅ Merged | #229 | — |
+| Boss: Giant Slime | ✅ Merged | #228 | — |
+| Passive: Vampirism | ✅ Merged | #231 | — |
+| VFX: Trail renderer | ✅ Merged | #232 | — |
+| Daily challenge seed | 🆕 Queued | #233 | — |
+| Relic system | 🆕 Queued | #234 | — |
 
 ## Addons
 
@@ -148,4 +165,5 @@ _Last updated: 2026-03-16 (Shepherd run ~10:10)_
 | Wave 1 | Core systems | 20 | 0 | 20 |
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 12 | 0 | 12 |
-| Wave 4 | Content & depth | 10 | 3 | 13 |
+| Wave 4 | Content & depth | 13 | 0 | 13 |
+| Wave 5 | Advanced | 6 | 5 | 11 |

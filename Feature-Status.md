@@ -22,7 +22,7 @@ _Last updated: 2026-03-16_
 | EnemySpawner (periodic spawn) | :white_check_mark: Merged | #154 | GLM |
 | Enemy group + XP drop | :white_check_mark: Merged | #162 | Qwen |
 | Enemy Variants (Bat/Zombie/Skeleton) | :white_check_mark: Merged | #177 | GLM |
-| Boss Enemy (charge attack, HP bar) | :hourglass: Retrying | #179 | Kimi→GLM |
+| Boss Enemy (charge attack, HP bar) | :hourglass: Retrying | #179 | Kimi→GLM→Attempt3 |
 
 ## Weapon System
 
@@ -32,7 +32,7 @@ _Last updated: 2026-03-16_
 | Projectile (move, hit, pierce) | :white_check_mark: Merged | #158 | GLM |
 | WeaponBase (auto-target, fire) | :white_check_mark: Merged | #159 | Qwen |
 | Garlic Aura (passive AOE) | :white_check_mark: Merged | #180 | GLM |
-| Holy Water (ground pool) | :hourglass: Retrying | #181 | Qwen→Kimi |
+| Holy Water (ground pool) | :hourglass: Retrying | #181 | Qwen→Kimi→Attempt3 |
 | Whip (melee arc) | :white_check_mark: Merged | #182 | Kimi |
 
 ## Upgrade System
@@ -69,6 +69,8 @@ _Last updated: 2026-03-16_
 |--------|--------|--------|-------|
 | Pause menu (ESC toggle) | :white_check_mark: Merged | #183 | Kimi |
 | Screen shake on damage | :white_check_mark: Merged | #184 | GLM |
+| Damage numbers (floating text) | :hourglass: Queued | #185 | — |
+| Audio manager (BGM + SFX) | :hourglass: Queued | #186 | — |
 
 ## Addons
 
@@ -81,7 +83,7 @@ _Last updated: 2026-03-16_
 
 | Feature | Priority |
 |---------|----------|
-| Damage numbers (floating text) | Medium |
-| Audio (BGM, SFX) | Medium |
 | High score persistence | Low |
 | Minimap | Low |
+| Survival timer HUD | Low |
+| Kill counter + stats tracking | Low |

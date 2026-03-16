@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~09:55)_
+_Last updated: 2026-03-16 (Shepherd run ~10:10)_
 
 ## Core Gameplay
 
@@ -76,7 +76,7 @@ _Last updated: 2026-03-16 (Shepherd run ~09:55)_
 | Movement speed boost | ✅ Merged | #209 | Qwen |
 | Cooldown reduction | ✅ Merged | #213 | — |
 | Luck (gem drop + rare upgrade bias) | ✅ Merged | #214 | — |
-| Thorns (reflect contact damage) | 🔄 In Queue | #220 | — |
+| Thorns (reflect contact damage) | ✅ Merged | #220 | — |
 
 ## VFX & Polish (Wave 3)
 
@@ -114,6 +114,7 @@ _Last updated: 2026-03-16 (Shepherd run ~09:55)_
 | Audio manager (BGM + SFX) | ✅ Merged | #186 | — |
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
 | DPS meter (rolling damage display) | 🔄 In Queue | #218 | — |
+| Weapon inventory bar (cooldown HUD) | 🔄 In Queue | #221 | — |
 
 ## Pickups & Quality of Life
 
@@ -123,7 +124,13 @@ _Last updated: 2026-03-16 (Shepherd run ~09:55)_
 | Survival timer HUD | ✅ Merged | #188 | — |
 | Kill counter + stats tracking | ✅ Merged | #189 | — |
 | High score persistence | ✅ Merged | #190 | — |
-| Treasure chests (random weapon/upgrade) | 🔄 In Queue | #219 | — |
+| Treasure chests (random weapon/upgrade) | ✅ Merged | #219 | — |
+
+## Game Feel (Wave 4 continued)
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| Combo counter (kill chain XP multiplier) | 🔄 In Queue | #222 | — |
 
 ## Addons
 
@@ -141,4 +148,4 @@ _Last updated: 2026-03-16 (Shepherd run ~09:55)_
 | Wave 1 | Core systems | 20 | 0 | 20 |
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 12 | 0 | 12 |
-| Wave 4 | Content & depth | 8 | 3 | 11 |
+| Wave 4 | Content & depth | 10 | 3 | 13 |

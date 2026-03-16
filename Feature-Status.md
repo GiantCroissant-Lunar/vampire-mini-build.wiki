@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~10:55)_
+_Last updated: 2026-03-16 (Shepherd run ~11:20)_
 
 ## Core Gameplay
 
@@ -46,7 +46,7 @@ _Last updated: 2026-03-16 (Shepherd run ~10:55)_
 | Bible (orbiting books) | ✅ Merged | #202 | — |
 | Knife (short-range stab) | ✅ Merged | #208 | GLM |
 | Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
-| Flamethrower (cone continuous damage) | 🆕 Queued | #227 | — |
+| Flamethrower (cone continuous damage) | 🔄 Re-triggered | #227 | — |
 
 ## Upgrade System
 
@@ -79,13 +79,14 @@ _Last updated: 2026-03-16 (Shepherd run ~10:55)_
 | Luck (gem drop + rare upgrade bias) | ✅ Merged | #214 | — |
 | Thorns (reflect contact damage) | ✅ Merged | #220 | — |
 
-## VFX & Polish (Wave 3)
+## VFX & Polish (Wave 3+)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Enemy death explosion | ✅ Merged | #205 | — |
 | Level-up flash | ✅ Merged | #207 | Kimi |
 | Weapon pickup glow | ✅ Merged | #210 | — |
+| Trail renderer (projectile trails) | 🆕 Queued | #229 | — |
 
 ## Map & Camera (Wave 3)
 
@@ -137,6 +138,12 @@ _Last updated: 2026-03-16 (Shepherd run ~10:55)_
 | Combo counter (kill chain XP multiplier) | ✅ Merged | #222 | — |
 | Audio: Hit sound variations (3-4 impacts) | ✅ Merged | #224 | — |
 
+## Wave 5 — Advanced
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| Boss: Giant Slime (splits on death) | 🆕 Queued | #228 | — |
+
 ## Addons
 
 | Addon | Status | Issues |
@@ -153,5 +160,5 @@ _Last updated: 2026-03-16 (Shepherd run ~10:55)_
 | Wave 1 | Core systems | 20 | 0 | 20 |
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 12 | 0 | 12 |
-| Wave 4 | Content & depth | 13 | 1 | 14 |
-| Wave 5 | Advanced | 0 | 3 | 3 |
+| Wave 4 | Content & depth | 13 | 5 | 18 |
+| Wave 5 | Advanced | 0 | 1 | 1 |

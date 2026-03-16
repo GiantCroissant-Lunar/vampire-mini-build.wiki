@@ -1,5 +1,7 @@
 # Feature Status
 
+_Last updated: 2026-03-16_
+
 ## Core Gameplay
 
 | System | Status | Issues | Agent |
@@ -8,7 +10,7 @@
 | PlayerController (movement, dash) | :white_check_mark: Merged | #144 | GLM |
 | PlayerHealth (HP, iframes, signals) | :white_check_mark: Merged | #145 | Kimi |
 | PlayerHud (HP bar, dash cooldown) | :white_check_mark: Merged | #146 | Qwen |
-| PlayerLevel (XP, level-up) | :hourglass: Pending | #160 | Retrying |
+| PlayerLevel (XP, level-up) | :white_check_mark: Merged | #160 | GLM |
 
 ## Enemy System
 
@@ -20,6 +22,7 @@
 | EnemySpawner (periodic spawn) | :white_check_mark: Merged | #154 | GLM |
 | Enemy group + XP drop | :white_check_mark: Merged | #162 | Qwen |
 | Enemy Variants (Bat/Zombie/Skeleton) | :white_check_mark: Merged | #177 | GLM |
+| Boss Enemy (charge attack, HP bar) | :hourglass: Retrying | #179 | Kimi→GLM |
 
 ## Weapon System
 
@@ -28,6 +31,9 @@
 | WeaponStats resource | :white_check_mark: Merged | #157 | Kimi |
 | Projectile (move, hit, pierce) | :white_check_mark: Merged | #158 | GLM |
 | WeaponBase (auto-target, fire) | :white_check_mark: Merged | #159 | Qwen |
+| Garlic Aura (passive AOE) | :white_check_mark: Merged | #180 | GLM |
+| Holy Water (ground pool) | :hourglass: Retrying | #181 | Qwen→Kimi |
+| Whip (melee arc) | :white_check_mark: Merged | #182 | Kimi |
 
 ## Upgrade System
 
@@ -63,3 +69,14 @@
 |-------|--------|--------|
 | Phantom Camera | :hourglass: Pending | #149 |
 | GdUnit4 NuGet packages | :white_check_mark: Merged | #148 |
+
+## Planned (Next Session)
+
+| Feature | Priority |
+|---------|----------|
+| Pause menu | High |
+| Damage numbers (floating text) | Medium |
+| Screen shake on hit | Medium |
+| Audio (BGM, SFX) | Medium |
+| High score persistence | Low |
+| Minimap | Low |

@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~11:45)_
+_Last updated: 2026-03-16 (Shepherd run ~12:00)_
 
 ## Core Gameplay
 
@@ -27,6 +27,7 @@ _Last updated: 2026-03-16 (Shepherd run ~11:45)_
 | Elite variants (3x HP, 2x XP, glow) | ✅ Merged | #215 | Qwen |
 | Ranged enemy (shoots projectiles) | ✅ Merged | #216 | Kimi |
 | Boss: Necromancer (summons, teleport) | ✅ Merged | #217 | GLM |
+| Swarm type (groups of 10+, fast) | 🔄 In Queue | #232 | — |
 
 ## Weapon System
 
@@ -78,6 +79,7 @@ _Last updated: 2026-03-16 (Shepherd run ~11:45)_
 | Cooldown reduction | ✅ Merged | #213 | — |
 | Luck (gem drop + rare upgrade bias) | ✅ Merged | #214 | — |
 | Thorns (reflect contact damage) | ✅ Merged | #220 | — |
+| Vampirism (heal % of enemy max HP on kill) | 🔄 In Queue | #231 | — |
 
 ## VFX & Polish (Wave 3+)
 
@@ -119,7 +121,7 @@ _Last updated: 2026-03-16 (Shepherd run ~11:45)_
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
 | Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
 | DPS meter (rolling damage display) | 🔄 In Queue | #218 | — |
-| Bestiary (enemy encyclopedia) | 🔄 Re-triggered | #230 | Qwen→GLM |
+| Bestiary (enemy encyclopedia) | 🔄 Re-triggered | #230 | Qwen→GLM retry |
 
 ## Pickups & Quality of Life
 
@@ -162,4 +164,4 @@ _Last updated: 2026-03-16 (Shepherd run ~11:45)_
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 13 | 0 | 13 |
 | Wave 4 | Content & depth | 14 | 3 | 17 |
-| Wave 5 | Advanced | 2 | 0 | 2 |
+| Wave 5 | Advanced | 2 | 2 | 4 |

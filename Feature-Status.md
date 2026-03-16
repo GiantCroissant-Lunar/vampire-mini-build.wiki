@@ -50,6 +50,7 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Flamethrower (cone continuous damage) | ✅ Merged | #227 | — |
 | Chain Lightning (arc between enemies) | ✅ Merged | #239 | — |
 | Saw Blade (slow spinning, DOT) | ✅ Merged | #256 | GLM |
+| Summon Familiar (orbiting spirit companion) | 🆕 Queued | #261 | — |
 
 ## Upgrade System
 
@@ -73,6 +74,7 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | System: Difficulty scaling | ✅ Merged | #235 | — |
 | System: New Game+ (carry-over passive) | ✅ Merged | #238 | — |
 | Run summary screen (kills/dmg/XP/time) | ✅ Merged | #255 | — |
+| Score multiplier (kill combo → score boost) | 🆕 Queued | #263 | — |
 
 ## Passives
 
@@ -85,8 +87,10 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Luck (gem drop + rare upgrade bias) | ✅ Merged | #214 | — |
 | Thorns (reflect contact damage) | ✅ Merged | #220 | — |
 | Vampirism (heal on kill) | ✅ Merged | #231 | — |
-| Critical Hit (chance for 2x damage) | 🆕 Queued | #258 | — |
-| Shield (invincibility bubble on hit) | 🆕 Queued | #260 | — |
+| Area of Effect boost | ✅ Merged | #257 | — |
+| Critical Hit (chance for 2x damage) | ✅ Merged | #258 | — |
+| Shield (invincibility bubble on hit) | ✅ Merged | #260 | — |
+| Multishot (extra parallel projectiles) | 🆕 Queued | #262 | — |
 
 ## VFX & Polish (Wave 3+)
 
@@ -98,7 +102,7 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | VFX: Trail renderer | ✅ Merged | #232 | — |
 | VFX: Hit freeze (50ms timescale pause) | ✅ Merged | #237 | — |
 | VFX: IFrame flash (sprite flicker) | ✅ Merged | #243 | — |
-| VFX: Screen shake on boss hit | 🆕 Queued | #259 | — |
+| VFX: Screen shake on boss hit | ✅ Merged | #259 | — |
 
 ## Map & Camera (Wave 3+)
 
@@ -181,5 +185,5 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Wave 3 | Polish & content | 13 | 0 | 13 |
 | Wave 4 | Content & depth | 17 | 0 | 17 |
 | Wave 5 | Advanced | 9 | 0 | 9 |
-| Wave 6 | Extended | 12 | 0 | 12 |
-| Wave 7 | More features | 0 | 3 queued | 3 |
+| Wave 6 | Extended passives & weapons | 14 | 0 | 14 |
+| Wave 7 | New systems | 0 | 3 active | 3 |

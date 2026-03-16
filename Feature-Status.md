@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run 05:45)_
+_Last updated: 2026-03-16 (Shepherd run 07:10)_
 
 ## Core Gameplay
 
@@ -23,6 +23,7 @@ _Last updated: 2026-03-16 (Shepherd run 05:45)_
 | Enemy group + XP drop | :white_check_mark: Merged | #162 | Qwen |
 | Enemy Variants (Bat/Zombie/Skeleton) | :white_check_mark: Merged | #177 | GLM |
 | Boss Enemy (charge attack, HP bar) | :white_check_mark: Merged | #179 | — |
+| Wave spawner (escalating difficulty) | :white_check_mark: Merged | #197 | Qwen |
 
 ## Weapon System
 
@@ -32,10 +33,11 @@ _Last updated: 2026-03-16 (Shepherd run 05:45)_
 | Projectile (move, hit, pierce) | :white_check_mark: Merged | #158 | GLM |
 | WeaponBase (auto-target, fire) | :white_check_mark: Merged | #159 | Qwen |
 | Garlic Aura (passive AOE) | :white_check_mark: Merged | #180 | GLM |
-| Holy Water (ground pool) | :hourglass: In Progress | #181 | — |
+| Holy Water (ground pool) | :construction: PR Open | #181 | Shepherd |
 | Whip (melee arc) | :white_check_mark: Merged | #182 | Kimi |
-| Lightning Ring (orbiting orbs) | :hourglass: In Progress | #193 | — |
-| Cross Boomerang (returning projectile) | :hourglass: In Progress | #194 | — |
+| Lightning Ring (orbiting orbs) | :white_check_mark: Merged | #193 | — |
+| Cross Boomerang (returning projectile) | :white_check_mark: Merged | #194 | — |
+| Fire Bolt (piercing fireball) | :hourglass: Queued | #199 | — |
 
 ## Upgrade System
 
@@ -65,6 +67,7 @@ _Last updated: 2026-03-16 (Shepherd run 05:45)_
 | Smoke test scene | :white_check_mark: Merged | #165 | Kimi |
 | Gameplay simulation test | :white_check_mark: Merged | #166 | Qwen |
 | GameplayLogger / transcript | :white_check_mark: Merged | #175 | GLM |
+| PlaySession (60s headless transcript) | :white_check_mark: Merged | #195 | — |
 
 ## UI & Effects
 
@@ -72,7 +75,7 @@ _Last updated: 2026-03-16 (Shepherd run 05:45)_
 |--------|--------|--------|-------|
 | Pause menu (ESC toggle) | :white_check_mark: Merged | #183 | Kimi |
 | Screen shake on damage | :white_check_mark: Merged | #184 | GLM |
-| Damage numbers (floating text) | :white_check_mark: Merged | #185 | — |
+| Damage numbers (floating text) | :white_check_mark: Merged | #185, #196 | — |
 | Audio manager (BGM + SFX) | :white_check_mark: Merged | #186 | — |
 | Minimap (player + enemy dots) | :white_check_mark: Merged | #191 | — |
 
@@ -84,6 +87,7 @@ _Last updated: 2026-03-16 (Shepherd run 05:45)_
 | Survival timer HUD | :white_check_mark: Merged | #188 | — |
 | Kill counter + stats tracking | :white_check_mark: Merged | #189 | — |
 | High score persistence | :white_check_mark: Merged | #190 | — |
+| Health regeneration passive | :hourglass: Queued | #198 | — |
 
 ## Addons
 

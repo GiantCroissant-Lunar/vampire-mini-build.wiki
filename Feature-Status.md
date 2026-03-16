@@ -63,6 +63,13 @@ _Last updated: 2026-03-16_
 | Gameplay simulation test | :white_check_mark: Merged | #166 | Qwen |
 | GameplayLogger / transcript | :white_check_mark: Merged | #175 | GLM |
 
+## UI & Effects
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| Pause menu (ESC toggle) | :white_check_mark: Merged | #183 | Kimi |
+| Screen shake on damage | :white_check_mark: Merged | #184 | GLM |
+
 ## Addons
 
 | Addon | Status | Issues |
@@ -74,9 +81,7 @@ _Last updated: 2026-03-16_
 
 | Feature | Priority |
 |---------|----------|
-| Pause menu | High |
 | Damage numbers (floating text) | Medium |
-| Screen shake on hit | Medium |
 | Audio (BGM, SFX) | Medium |
 | High score persistence | Low |
 | Minimap | Low |

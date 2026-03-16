@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~10:20)_
+_Last updated: 2026-03-16 (Shepherd run ~10:55)_
 
 ## Core Gameplay
 
@@ -46,6 +46,7 @@ _Last updated: 2026-03-16 (Shepherd run ~10:20)_
 | Bible (orbiting books) | ✅ Merged | #202 | — |
 | Knife (short-range stab) | ✅ Merged | #208 | GLM |
 | Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
+| Flamethrower (cone continuous damage) | 🆕 Queued | #227 | — |
 
 ## Upgrade System
 
@@ -92,6 +93,8 @@ _Last updated: 2026-03-16 (Shepherd run ~10:20)_
 |--------|--------|--------|-------|
 | Arena boundaries (invisible walls) | ✅ Merged | #204 | — |
 | Camera smooth zoom (enemy count) | ✅ Merged | #211 | — |
+| Map: Tilemap background (proc tiles) | ✅ Merged | #223 | — |
+| Map: Destructible props (barrels/crates) | 🆕 Queued | #226 | — |
 
 ## Testing & Infrastructure
 
@@ -115,6 +118,7 @@ _Last updated: 2026-03-16 (Shepherd run ~10:20)_
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
 | Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
 | DPS meter (rolling damage display) | 🔄 In Queue | #218 | — |
+| Achievement tracker (milestones + toast) | 🆕 Queued | #225 | — |
 
 ## Pickups & Quality of Life
 
@@ -131,8 +135,7 @@ _Last updated: 2026-03-16 (Shepherd run ~10:20)_
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Combo counter (kill chain XP multiplier) | ✅ Merged | #222 | — |
-| Map: Tilemap background (procedural tiles) | 🔄 In Queue | #223 | — |
-| Audio: Hit sound variations (3-4 impacts) | 🔄 In Queue | #224 | — |
+| Audio: Hit sound variations (3-4 impacts) | ✅ Merged | #224 | — |
 
 ## Addons
 
@@ -145,9 +148,10 @@ _Last updated: 2026-03-16 (Shepherd run ~10:20)_
 
 ## Wave Progress Summary
 
-| Wave | Theme | Done | In Queue | Total |
-|------|-------|------|----------|-------|
+| Wave | Theme | Done | Queued | Total |
+|------|-------|------|--------|-------|
 | Wave 1 | Core systems | 20 | 0 | 20 |
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 12 | 0 | 12 |
-| Wave 4 | Content & depth | 11 | 3 | 14 |
+| Wave 4 | Content & depth | 13 | 1 | 14 |
+| Wave 5 | Advanced | 0 | 3 | 3 |

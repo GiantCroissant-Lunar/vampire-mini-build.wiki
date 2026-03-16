@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~10:10)_
+_Last updated: 2026-03-16 (Shepherd run ~10:20)_
 
 ## Core Gameplay
 
@@ -113,8 +113,8 @@ _Last updated: 2026-03-16 (Shepherd run ~10:10)_
 | Damage numbers (floating text) | ✅ Merged | #185, #196 | — |
 | Audio manager (BGM + SFX) | ✅ Merged | #186 | — |
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
+| Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
 | DPS meter (rolling damage display) | 🔄 In Queue | #218 | — |
-| Weapon inventory bar (cooldown HUD) | 🔄 In Queue | #221 | — |
 
 ## Pickups & Quality of Life
 
@@ -130,7 +130,9 @@ _Last updated: 2026-03-16 (Shepherd run ~10:10)_
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
-| Combo counter (kill chain XP multiplier) | 🔄 In Queue | #222 | — |
+| Combo counter (kill chain XP multiplier) | ✅ Merged | #222 | — |
+| Map: Tilemap background (procedural tiles) | 🔄 In Queue | #223 | — |
+| Audio: Hit sound variations (3-4 impacts) | 🔄 In Queue | #224 | — |
 
 ## Addons
 
@@ -148,4 +150,4 @@ _Last updated: 2026-03-16 (Shepherd run ~10:10)_
 | Wave 1 | Core systems | 20 | 0 | 20 |
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 12 | 0 | 12 |
-| Wave 4 | Content & depth | 10 | 3 | 13 |
+| Wave 4 | Content & depth | 11 | 3 | 14 |

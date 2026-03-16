@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~14:00)_
+_Last updated: 2026-03-16 (Shepherd run ~14:55)_
 
 ## Core Gameplay
 
@@ -90,6 +90,7 @@ _Last updated: 2026-03-16 (Shepherd run ~14:00)_
 | Level-up flash | ✅ Merged | #207 | Kimi |
 | Weapon pickup glow | ✅ Merged | #210 | — |
 | VFX: Trail renderer | ✅ Merged | #232 | — |
+| VFX: IFrame flash (sprite flicker on damage) | 🆕 Queued | #243 | — |
 
 ## Map & Camera (Wave 3)
 
@@ -133,6 +134,7 @@ _Last updated: 2026-03-16 (Shepherd run ~14:00)_
 | Kill counter + stats tracking | ✅ Merged | #189 | — |
 | High score persistence | ✅ Merged | #190 | — |
 | Treasure chests (random weapon/upgrade) | ✅ Merged | #219 | — |
+| System: Magnet item (pull all XP gems) | 🆕 Queued | #242 | — |
 
 ## Game Feel (Wave 4)
 
@@ -172,4 +174,4 @@ _Last updated: 2026-03-16 (Shepherd run ~14:00)_
 | Wave 3 | Polish & content | 13 | 0 | 13 |
 | Wave 4 | Content & depth | 14 | 3 (retrying) | 17 |
 | Wave 5 | Advanced | 5 | 3 new queued | 8 |
-| Wave 6 | Extended | 0 | 3 new queued | 3 |
+| Wave 6 | Extended | 0 | 6 new queued | 6 |

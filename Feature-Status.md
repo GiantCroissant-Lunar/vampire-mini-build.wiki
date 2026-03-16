@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~07:15)_
+_Last updated: 2026-03-16 (Shepherd run ~07:30)_
 
 ## Core Gameplay
 
@@ -38,8 +38,9 @@ _Last updated: 2026-03-16 (Shepherd run ~07:15)_
 | Lightning Ring (orbiting orbs) | :white_check_mark: Merged | #193 | — |
 | Cross Boomerang (returning projectile) | :white_check_mark: Merged | #194 | — |
 | Fire Bolt (piercing fireball) | :white_check_mark: Merged | #199 | GLM |
-| Magic Missile (homing projectile) | :hourglass: Queued | #200 | — |
-| Axe (arcing thrown weapon) | :hourglass: Queued | #201 | — |
+| Magic Missile (homing projectile) | :white_check_mark: Merged | #200 | — |
+| Axe (arcing thrown weapon) | :white_check_mark: Merged | #201 | — |
+| Bible (orbiting books) | :hourglass: Queued | #202 | — |
 
 ## Upgrade System
 
@@ -65,6 +66,7 @@ _Last updated: 2026-03-16 (Shepherd run ~07:15)_
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Health regeneration | :white_check_mark: Merged | #198 | — |
+| Armor (flat damage reduction) | :hourglass: Queued | #203 | — |
 
 ## Testing & Infrastructure
 

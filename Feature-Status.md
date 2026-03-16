@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~08:15)_
+_Last updated: 2026-03-16 (Shepherd run ~session 2)_
 
 ## Core Gameplay
 
@@ -24,6 +24,9 @@ _Last updated: 2026-03-16 (Shepherd run ~08:15)_
 | Enemy Variants (Bat/Zombie/Skeleton) | ✅ Merged | #177 | GLM |
 | Boss Enemy (charge attack, HP bar) | ✅ Merged | #179 | — |
 | Wave spawner (escalating difficulty) | ✅ Merged | #197 | Qwen |
+| Elite variants (3x HP, 2x XP, glow) | 🔄 In Queue | #215 | — |
+| Ranged enemy (shoots projectiles) | 🔄 In Queue | #216 | — |
+| Boss: Necromancer (summons, teleport) | 🔄 In Queue | #217 | — |
 
 ## Weapon System
 
@@ -33,7 +36,7 @@ _Last updated: 2026-03-16 (Shepherd run ~08:15)_
 | Projectile (move, hit, pierce) | ✅ Merged | #158 | GLM |
 | WeaponBase (auto-target, fire) | ✅ Merged | #159 | Qwen |
 | Garlic Aura (passive AOE) | ✅ Merged | #180 | GLM |
-| Holy Water (ground pool) | 🚧 PR #2 Open | #181 | Shepherd |
+| Holy Water (ground pool) | ✅ Merged | #181 | Shepherd |
 | Whip (melee arc) | ✅ Merged | #182 | Kimi |
 | Lightning Ring (orbiting orbs) | ✅ Merged | #193 | — |
 | Cross Boomerang (returning projectile) | ✅ Merged | #194 | — |
@@ -42,7 +45,7 @@ _Last updated: 2026-03-16 (Shepherd run ~08:15)_
 | Axe (arcing thrown weapon) | ✅ Merged | #201 | — |
 | Bible (orbiting books) | ✅ Merged | #202 | — |
 | Knife (short-range stab) | ✅ Merged | #208 | GLM |
-| Runetracer (bouncing projectile) | 🔄 In Queue | #212 | — |
+| Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
 
 ## Upgrade System
 
@@ -71,8 +74,8 @@ _Last updated: 2026-03-16 (Shepherd run ~08:15)_
 | Health regeneration | ✅ Merged | #198 | — |
 | Armor (flat damage reduction) | ✅ Merged | #203 | — |
 | Movement speed boost | ✅ Merged | #209 | Qwen |
-| Cooldown reduction | 🔄 In Queue | #213 | — |
-| Luck (gem drop + rare upgrade bias) | 🔄 In Queue | #214 | — |
+| Cooldown reduction | ✅ Merged | #213 | — |
+| Luck (gem drop + rare upgrade bias) | ✅ Merged | #214 | — |
 
 ## VFX & Polish (Wave 3)
 

@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~12:00)_
+_Last updated: 2026-03-16 (Shepherd run ~12:40)_
 
 ## Core Gameplay
 
@@ -27,7 +27,7 @@ _Last updated: 2026-03-16 (Shepherd run ~12:00)_
 | Elite variants (3x HP, 2x XP, glow) | ✅ Merged | #215 | Qwen |
 | Ranged enemy (shoots projectiles) | ✅ Merged | #216 | Kimi |
 | Boss: Necromancer (summons, teleport) | ✅ Merged | #217 | GLM |
-| Swarm type (groups of 10+, fast) | 🔄 In Queue | #232 | — |
+| Enemies: Swarm type (10+ tiny fast) | ✅ Merged | #229 | — |
 
 ## Weapon System
 
@@ -47,7 +47,7 @@ _Last updated: 2026-03-16 (Shepherd run ~12:00)_
 | Bible (orbiting books) | ✅ Merged | #202 | — |
 | Knife (short-range stab) | ✅ Merged | #208 | GLM |
 | Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
-| Flamethrower (cone continuous damage) | 🔄 In Queue | #227 | — |
+| Flamethrower (cone continuous damage) | 🔄 Retrying | #227 | GLM retry |
 
 ## Upgrade System
 
@@ -79,25 +79,24 @@ _Last updated: 2026-03-16 (Shepherd run ~12:00)_
 | Cooldown reduction | ✅ Merged | #213 | — |
 | Luck (gem drop + rare upgrade bias) | ✅ Merged | #214 | — |
 | Thorns (reflect contact damage) | ✅ Merged | #220 | — |
-| Vampirism (heal % of enemy max HP on kill) | 🔄 In Queue | #231 | — |
+| Vampirism (heal on kill) | ✅ Merged | #231 | — |
 
-## VFX & Polish (Wave 3+)
+## VFX & Polish (Wave 3)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Enemy death explosion | ✅ Merged | #205 | — |
 | Level-up flash | ✅ Merged | #207 | Kimi |
 | Weapon pickup glow | ✅ Merged | #210 | — |
-| Trail renderer (projectile trails) | ✅ Merged | #229 | — |
+| VFX: Trail renderer | ✅ Merged | #232 | — |
 
-## Map & Camera
+## Map & Camera (Wave 3)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Arena boundaries (invisible walls) | ✅ Merged | #204 | — |
 | Camera smooth zoom (enemy count) | ✅ Merged | #211 | — |
-| Map: Tilemap background (proc tiles) | ✅ Merged | #223 | — |
-| Map: Destructible props (barrels/crates) | ✅ Merged | #226 | — |
+| Tilemap background (procedural ground) | ✅ Merged | #223 | — |
 
 ## Testing & Infrastructure
 
@@ -120,8 +119,8 @@ _Last updated: 2026-03-16 (Shepherd run ~12:00)_
 | Audio manager (BGM + SFX) | ✅ Merged | #186 | — |
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
 | Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
-| DPS meter (rolling damage display) | 🔄 In Queue | #218 | — |
-| Bestiary (enemy encyclopedia) | 🔄 Re-triggered | #230 | Qwen→GLM retry |
+| DPS meter (rolling damage display) | 🔄 Retrying | #218 | GLM retry |
+| Bestiary (enemy encyclopedia) | 🔄 Retrying | #230 | GLM retry |
 
 ## Pickups & Quality of Life
 
@@ -133,19 +132,22 @@ _Last updated: 2026-03-16 (Shepherd run ~12:00)_
 | High score persistence | ✅ Merged | #190 | — |
 | Treasure chests (random weapon/upgrade) | ✅ Merged | #219 | — |
 
-## Game Feel (Wave 4 continued)
+## Game Feel (Wave 4)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Combo counter (kill chain XP multiplier) | ✅ Merged | #222 | — |
 | Audio: Hit sound variations (3-4 impacts) | ✅ Merged | #224 | — |
 
-## Wave 5 — Advanced
+## Advanced Systems (Wave 5)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Achievement tracker (milestones) | ✅ Merged | #225 | — |
+| Map: Destructible props (barrels/crates) | ✅ Merged | #226 | — |
 | Boss: Giant Slime (splits on death) | ✅ Merged | #228 | — |
+| System: Daily challenge seed | 🆕 Queued | #233 | — |
+| System: Relic system | 🆕 Queued | #234 | — |
 
 ## Addons
 
@@ -158,10 +160,10 @@ _Last updated: 2026-03-16 (Shepherd run ~12:00)_
 
 ## Wave Progress Summary
 
-| Wave | Theme | Done | In Queue | Total |
-|------|-------|------|----------|-------|
+| Wave | Theme | Done | In Queue/Retry | Total |
+|------|-------|------|----------------|-------|
 | Wave 1 | Core systems | 20 | 0 | 20 |
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 13 | 0 | 13 |
-| Wave 4 | Content & depth | 14 | 3 | 17 |
-| Wave 5 | Advanced | 2 | 2 | 4 |
+| Wave 4 | Content & depth | 14 | 3 (retrying) | 17 |
+| Wave 5 | Advanced | 3 | 2 new + 0 | 5 |

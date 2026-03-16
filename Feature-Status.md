@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~22:30 UTC+8)_
+_Last updated: 2026-03-17 (Shepherd run)_
 
 ## Core Gameplay
 
@@ -49,7 +49,7 @@ _Last updated: 2026-03-16 (Shepherd run ~22:30 UTC+8)_
 | Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
 | Flamethrower (cone continuous damage) | ✅ Merged | #227 | — |
 | Chain Lightning (arc between enemies) | ✅ Merged | #239 | — |
-| Saw Blade (slow spinning, DOT) | 🆕 Queued | #256 | — |
+| Saw Blade (slow spinning, DOT) | ✅ Merged | #256 | GLM |
 
 ## Upgrade System
 
@@ -72,7 +72,7 @@ _Last updated: 2026-03-16 (Shepherd run ~22:30 UTC+8)_
 | Integration: all systems wired | ✅ Merged | #206 | — |
 | System: Difficulty scaling | ✅ Merged | #235 | — |
 | System: New Game+ (carry-over passive) | ✅ Merged | #238 | — |
-| Run summary screen (kills/dmg/XP/time) | 🆕 Queued | #255 | — |
+| Run summary screen (kills/dmg/XP/time) | ✅ Merged | #255 | — |
 
 ## Passives
 
@@ -85,6 +85,8 @@ _Last updated: 2026-03-16 (Shepherd run ~22:30 UTC+8)_
 | Luck (gem drop + rare upgrade bias) | ✅ Merged | #214 | — |
 | Thorns (reflect contact damage) | ✅ Merged | #220 | — |
 | Vampirism (heal on kill) | ✅ Merged | #231 | — |
+| Critical Hit (chance for 2x damage) | 🆕 Queued | #258 | — |
+| Shield (invincibility bubble on hit) | 🆕 Queued | #260 | — |
 
 ## VFX & Polish (Wave 3+)
 
@@ -96,6 +98,7 @@ _Last updated: 2026-03-16 (Shepherd run ~22:30 UTC+8)_
 | VFX: Trail renderer | ✅ Merged | #232 | — |
 | VFX: Hit freeze (50ms timescale pause) | ✅ Merged | #237 | — |
 | VFX: IFrame flash (sprite flicker) | ✅ Merged | #243 | — |
+| VFX: Screen shake on boss hit | 🆕 Queued | #259 | — |
 
 ## Map & Camera (Wave 3+)
 
@@ -141,7 +144,7 @@ _Last updated: 2026-03-16 (Shepherd run ~22:30 UTC+8)_
 | Kill counter + stats tracking | ✅ Merged | #189 | — |
 | High score persistence | ✅ Merged | #190 | — |
 | Treasure chests (random weapon/upgrade) | ✅ Merged | #219 | — |
-| System: Magnet item (pull all XP gems) | 🔄 Retrying | #242 | GLM |
+| System: Magnet item (pull all XP gems) | ✅ Merged | #242 | — |
 
 ## Game Feel (Wave 4+)
 
@@ -178,5 +181,5 @@ _Last updated: 2026-03-16 (Shepherd run ~22:30 UTC+8)_
 | Wave 3 | Polish & content | 13 | 0 | 13 |
 | Wave 4 | Content & depth | 17 | 0 | 17 |
 | Wave 5 | Advanced | 9 | 0 | 9 |
-| Wave 6 | Extended | 11 | 1 retrying | 12 |
-| Wave 7 | New features | 0 | 3 queued | 3 |
+| Wave 6 | Extended | 12 | 0 | 12 |
+| Wave 7 | More features | 0 | 3 queued | 3 |

@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~07:30)_
+_Last updated: 2026-03-16 (Shepherd run ~08:00)_
 
 ## Core Gameplay
 
@@ -33,14 +33,15 @@ _Last updated: 2026-03-16 (Shepherd run ~07:30)_
 | Projectile (move, hit, pierce) | :white_check_mark: Merged | #158 | GLM |
 | WeaponBase (auto-target, fire) | :white_check_mark: Merged | #159 | Qwen |
 | Garlic Aura (passive AOE) | :white_check_mark: Merged | #180 | GLM |
-| Holy Water (ground pool) | :construction: PR Open | #181 | Shepherd |
+| Holy Water (ground pool) | :construction: PR #2 Open | #181 | Shepherd |
 | Whip (melee arc) | :white_check_mark: Merged | #182 | Kimi |
 | Lightning Ring (orbiting orbs) | :white_check_mark: Merged | #193 | — |
 | Cross Boomerang (returning projectile) | :white_check_mark: Merged | #194 | — |
 | Fire Bolt (piercing fireball) | :white_check_mark: Merged | #199 | GLM |
 | Magic Missile (homing projectile) | :white_check_mark: Merged | #200 | — |
 | Axe (arcing thrown weapon) | :white_check_mark: Merged | #201 | — |
-| Bible (orbiting books) | :hourglass: Queued | #202 | — |
+| Bible (orbiting books) | :white_check_mark: Merged | #202 | — |
+| Knife (short-range stab) | :white_check_mark: Merged | #208 | GLM |
 
 ## Upgrade System
 
@@ -60,13 +61,30 @@ _Last updated: 2026-03-16 (Shepherd run ~07:30)_
 | Game Over screen | :white_check_mark: Merged | #176 | Kimi |
 | Title screen | :white_check_mark: Merged | #178 | Qwen |
 | Level up (XP threshold → upgrade choice) | :white_check_mark: Merged | #192 | — |
+| Integration: all systems wired | :white_check_mark: Merged | #206 | — |
 
 ## Passives
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Health regeneration | :white_check_mark: Merged | #198 | — |
-| Armor (flat damage reduction) | :hourglass: Queued | #203 | — |
+| Armor (flat damage reduction) | :white_check_mark: Merged | #203 | — |
+| Movement speed boost | :white_check_mark: Merged | #209 | Qwen |
+
+## VFX & Polish (Wave 3)
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| Enemy death explosion | :white_check_mark: Merged | #205 | — |
+| Level-up flash | :white_check_mark: Merged | #207 | Kimi |
+| Weapon pickup glow | :arrows_counterclockwise: In Queue | #210 | — |
+
+## Map & Camera (Wave 3)
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| Arena boundaries (invisible walls) | :white_check_mark: Merged | #204 | — |
+| Camera smooth zoom (enemy count) | :arrows_counterclockwise: In Queue | #211 | — |
 
 ## Testing & Infrastructure
 

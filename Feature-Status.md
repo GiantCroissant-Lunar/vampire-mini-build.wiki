@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16_
+_Last updated: 2026-03-16 (Shepherd run 04:00)_
 
 ## Core Gameplay
 

@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run 04:00)_
+_Last updated: 2026-03-16 (Shepherd run 04:30)_
 
 ## Core Gameplay
 
@@ -71,6 +71,7 @@ _Last updated: 2026-03-16 (Shepherd run 04:00)_
 | Screen shake on damage | :white_check_mark: Merged | #184 | GLM |
 | Damage numbers (floating text) | :white_check_mark: Merged | #185 | — |
 | Audio manager (BGM + SFX) | :white_check_mark: Merged | #186 | — |
+| Minimap (player + enemy dots) | :hourglass: In Progress | #191 | — |
 
 ## Pickups & Quality of Life
 
@@ -79,7 +80,13 @@ _Last updated: 2026-03-16 (Shepherd run 04:00)_
 | XP gem magnet | :white_check_mark: Merged | #187 | — |
 | Survival timer HUD | :white_check_mark: Merged | #188 | — |
 | Kill counter + stats tracking | :white_check_mark: Merged | #189 | — |
-| High score persistence | :hourglass: In Progress | #190 | — |
+| High score persistence | :white_check_mark: Merged | #190 | — |
+
+## Game Systems
+
+| System | Status | Issues | Agent |
+|--------|--------|--------|-------|
+| Level up (XP threshold → upgrade choice) | :hourglass: In Progress | #192 | — |
 
 ## Addons
 
@@ -87,9 +94,3 @@ _Last updated: 2026-03-16 (Shepherd run 04:00)_
 |-------|--------|--------|
 | Phantom Camera | :hourglass: Pending | #149 |
 | GdUnit4 NuGet packages | :white_check_mark: Merged | #148 |
-
-## Planned (Next Session)
-
-| Feature | Priority |
-|---------|----------|
-| Minimap | Low |

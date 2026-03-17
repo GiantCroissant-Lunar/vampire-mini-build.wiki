@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-18 (Shepherd run 15)_
+_Last updated: 2026-03-18 (Shepherd run 16)_
 
 ## Pipeline Status
 
@@ -245,4 +245,10 @@ Shepherd run 15 (2026-03-18): Pipeline starved (0 open agent issues). Issues #33
 | Wave 7 | New feature batches (runs 1-8) | 18 | 0 | 18 |
 | Wave 8 | Ghost, Black Hole, Glass Cannon | 3 | 0 | 3 |
 | Wave 9 | Prestige, Pendulum Blade, Cursed Blood | 2 | 1 | 3 |
-| Wave 10 | Cursed Blood fix, Adrenaline Rush, Lightning Whip | 0 | 3 | 3 |
+| Wave 10 | Cursed Blood fix, Adrenaline Rush, Lightning Whip | 3 | 0 | 3 |
+| Wave 11 | Leaderboard, Character Select, Ghost Form | 3 | 0 | 3 |
+| Wave 12 | Time Warp, Crossbow, Run Timer | 3 | 0 | 3 |
+| Wave 13 | Blood Frenzy, Floating Damage, Plague Doctor | 3 | 0 | 3 |
+| Wave 14 | Boomerang Axe, Shrine of Power, Formation Shield | 3 | 0 | 3 |
+| Wave 15 | Toxic Cloud, Curse of Weakness, Spellblade | 3 | 0 | 3 |
+| Wave 16 | Void Rift, Overcharge, Altar of Sacrifice | 0 | 3 | 3 |

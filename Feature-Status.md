@@ -1,18 +1,19 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 6)_
+_Last updated: 2026-03-17 (Shepherd run 7)_
 
 ## Pipeline Status
 
-Shepherd run 6 (2026-03-17): Issue #295 (Mini-map) re-triggered after NETSDK1022 csproj duplicate fix. Created 2 new issues: #299 (Passive: Reaper) and #300 (Weapon: Meteor Shower). Deleted 2 stale branches (closed #293, #294). Pipeline has 3 open agent issues: #295, #299, #300.
+Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried label. Root cause: agent created both MiniMap.cs and Minimap.cs (case-sensitive duplicate on Linux = NETSDK1022 error). Added targeted fix comment and re-triggered. Deleted 5 stale branches (closed #296-#300). Created 3 new issues: #301 (Passive: Movement speed boost), #302 (Passive: Cooldown reduction), #303 (Passive: Luck). Pipeline now has 4 open agent issues.
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #295 | UI: Mini-map -- radar overlay showing player and nearby enemy positions | agent |
-| #299 | Passive: Reaper -- bonus XP from kills scales with current kill streak | agent |
-| #300 | Weapon: Meteor Shower -- calls down falling projectiles at random positions | agent |
+| #295 | UI: Mini-map -- radar overlay | agent |
+| #301 | Passive: Movement speed boost | agent |
+| #302 | Passive: Cooldown reduction | agent |
+| #303 | Passive: Luck | agent |
 
 ## Core Gameplay
 
@@ -70,7 +71,8 @@ Shepherd run 6 (2026-03-17): Issue #295 (Mini-map) re-triggered after NETSDK1022
 | Frost Nova (expanding ice ring) | Done | #278 |
 | Chain Whip (multi-segment melee sweep arc) | Active | #281 |
 | Lightning Staff (piercing electric beam) | Done | #285 |
-| Scythe (sweeping arc melee, all in front) | Active | #290 |
+| Scythe (sweeping arc melee, all in front) | Done | #298 |
+| Meteor Shower (falling projectiles) | Done | #300 |
 
 ## Upgrade System
 
@@ -104,9 +106,12 @@ Shepherd run 6 (2026-03-17): Issue #295 (Mini-map) re-triggered after NETSDK1022
 |--------|--------|--------|
 | Health regeneration | Done | #198 |
 | Armor (flat damage reduction) | Done | #203 |
-| Movement speed boost | Done | #209 |
-| Cooldown reduction | Done | #213 |
-| Luck (gem drop + rare upgrade bias) | Done | #214 |
+| Movement speed boost v1 | Done | #209 |
+| Movement speed boost v2 | Active | #301 |
+| Cooldown reduction v1 | Done | #213 |
+| Cooldown reduction v2 | Active | #302 |
+| Luck v1 (gem drop + rare upgrade bias) | Done | #214 |
+| Luck v2 | Active | #303 |
 | Thorns (reflect contact damage) | Done | #220 |
 | Vampirism (heal on kill) | Done | #231 |
 | Area of Effect boost | Done | #257 |
@@ -120,8 +125,9 @@ Shepherd run 6 (2026-03-17): Issue #295 (Mini-map) re-triggered after NETSDK1022
 | Necromancy (slain enemies rise as skeletons) | Done | #284 |
 | Momentum (kill streak stacking speed boost) | Done | #286 |
 | Magnet Radius (XP gem pickup range) | Done | #289 |
-| Explosive Death (AoE explosion on kill) | Active | #291 |
-| Poison Touch (DoT on contact) | Active | #292 |
+| Explosive Death (AoE explosion on kill) | Done | #291 |
+| Poison Touch (DoT on contact) | Done | #292 |
+| Reaper (bonus XP scales with kill streak) | Done | #299 |
 
 ## VFX and Polish
 
@@ -136,6 +142,7 @@ Shepherd run 6 (2026-03-17): Issue #295 (Mini-map) re-triggered after NETSDK1022
 | Screen shake on boss hit | Done | #259 |
 | Hit freeze v2 (singleton, real-time clock) | Done | #271 |
 | Screen blood splatter (red vignette on hit) | Done | #288 |
+| Level-up flash v2 | Done | #297 |
 
 ## Map and Camera
 
@@ -177,6 +184,7 @@ Shepherd run 6 (2026-03-17): Issue #295 (Mini-map) re-triggered after NETSDK1022
 | Treasure chests (random weapon/upgrade) | Done | #219 |
 | Magnet item (pull all XP gems) | Done | #242 |
 | System: Pause on focus loss | Done | #287 |
+| System: Loot table system | Done | #296 |
 
 ## Game Feel
 
@@ -216,4 +224,4 @@ Shepherd run 6 (2026-03-17): Issue #295 (Mini-map) re-triggered after NETSDK1022
 | Wave 4 | Content and depth | 17 | 0 | 17 |
 | Wave 5 | Advanced | 9 | 0 | 9 |
 | Wave 6 | Extended passives and weapons | 21 | 0 | 21 |
-| Wave 7 | New feature batches (runs 1-5) | 9 | 3 | 12 | 6 | 3 | 9 |
+| Wave 7 | New feature batches (runs 1-7) | 18 | 4 | 22 |

@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 9)_
+_Last updated: 2026-03-17 (Shepherd run 10)_
 
 ## Pipeline Status
 
@@ -8,13 +8,15 @@ Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried labe
 
 Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issues #304 (Black Hole), #305 (Glass Cannon), #306 (Ghost) all closed and branches deleted (0 commits ahead of main). Created 3 new issues: #308 (System: Prestige mode), #309 (Weapon: Pendulum Blade), #310 (Passive: Cursed Blood). CI healthy — last integration build: success.
 
+Shepherd run 10 (2026-03-17): Issue #310 (Passive: Cursed Blood) found with agent-retried label — 2 agent failures (GLM). Root cause: agents used GetNode(NodePath) passing the type name instead of GetNode(PlayerPath) (the property name), and signal connections missing Callable.From(). Added exact fix comment and re-triggered by cycling agent label. Deleted 3 stale branches (#307, #308, #309 — all closed). Created 2 new issues: #311 (Passive: Adrenaline Rush), #312 (Weapon: Lightning Whip). Pipeline refilled to 3 open agent issues.
+
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #308 | System: Prestige mode (persistent stat boosts) | agent |
-| #309 | Weapon: Pendulum Blade (accelerating arc) | agent |
-| #310 | Passive: Cursed Blood (damage boost on hit) | agent |
+| #310 | Passive: Cursed Blood (damage boost on hit) | agent (re-triggered) |
+| #311 | Passive: Adrenaline Rush (5 kills = invincibility) | agent |
+| #312 | Weapon: Lightning Whip (chained lightning) | agent |
 
 ## Core Gameplay
 
@@ -42,7 +44,7 @@ Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issue
 | Ranged enemy (shoots projectiles) | Done | #216 |
 | Boss: Necromancer (summons, teleport) | Done | #217 |
 | Enemies: Swarm type (10+ tiny fast) | Done | #229 |
-| Enemies: Ghost (phasing, flicker) | Active | #306 |
+| Enemies: Ghost (phasing, flicker) | Done | #306 |
 
 ## Weapon System
 
@@ -71,11 +73,12 @@ Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issue
 | Graviton Pulse (AOE pull burst) | Done | #272 |
 | Shockwave (ground-pound radial burst) | Done | #276 |
 | Frost Nova (expanding ice ring) | Done | #278 |
-| Chain Whip (multi-segment melee sweep arc) | Active | #281 |
+| Chain Whip (multi-segment melee sweep arc) | Done | #281 |
 | Lightning Staff (piercing electric beam) | Done | #285 |
 | Scythe (sweeping arc melee, all in front) | Done | #298 |
 | Meteor Shower (falling projectiles) | Done | #300 |
-| Black Hole (gravity well, pulls enemies) | Active | #304 |
+| Black Hole (gravity well, pulls enemies) | Done | #304 |
+| Lightning Whip (chained lightning jumps) | Active | #312 |
 
 ## Upgrade System
 
@@ -110,11 +113,11 @@ Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issue
 | Health regeneration | Done | #198 |
 | Armor (flat damage reduction) | Done | #203 |
 | Movement speed boost v1 | Done | #209 |
-| Movement speed boost v2 | Active | #301 |
+| Movement speed boost v2 | Done | #301 |
 | Cooldown reduction v1 | Done | #213 |
-| Cooldown reduction v2 | Active | #302 |
+| Cooldown reduction v2 | Done | #302 |
 | Luck v1 (gem drop + rare upgrade bias) | Done | #214 |
-| Luck v2 | Active | #303 |
+| Luck v2 | Done | #303 |
 | Thorns (reflect contact damage) | Done | #220 |
 | Vampirism (heal on kill) | Done | #231 |
 | Area of Effect boost | Done | #257 |
@@ -131,7 +134,9 @@ Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issue
 | Explosive Death (AoE explosion on kill) | Done | #291 |
 | Poison Touch (DoT on contact) | Done | #292 |
 | Reaper (bonus XP scales with kill streak) | Done | #299 |
-| Glass Cannon (+50% damage, -30% max HP) | Active | #305 |
+| Glass Cannon (+50% damage, -30% max HP) | Done | #305 |
+| Cursed Blood (damage boost on hit) | Active (re-triggered) | #310 |
+| Adrenaline Rush (5 kills = invincibility) | Active | #311 |
 
 ## VFX and Polish
 
@@ -208,6 +213,8 @@ Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issue
 | Daily challenge seed | Done | #233 |
 | Relic system | Done | #234 |
 | Spell Echo (chance to cast weapon twice) | Done | #279 |
+| Prestige mode (persistent stat boosts) | Done | #308 |
+| Pendulum Blade (accelerating swing arc) | Done | #309 |
 
 ## Addons
 
@@ -230,4 +237,5 @@ Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issue
 | Wave 6 | Extended passives and weapons | 21 | 0 | 21 |
 | Wave 7 | New feature batches (runs 1-8) | 18 | 0 | 18 |
 | Wave 8 | Ghost, Black Hole, Glass Cannon | 3 | 0 | 3 |
-| Wave 9 | Prestige, Pendulum Blade, Cursed Blood | 0 | 3 | 3 |
+| Wave 9 | Prestige, Pendulum Blade, Cursed Blood | 2 | 1 | 3 |
+| Wave 10 | Cursed Blood fix, Adrenaline Rush, Lightning Whip | 0 | 3 | 3 |

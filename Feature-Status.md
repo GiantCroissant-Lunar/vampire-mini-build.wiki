@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 4)_
+_Last updated: 2026-03-17 (Shepherd run 5)_
 
 ## Pipeline Status
 
@@ -69,7 +69,8 @@ _Last updated: 2026-03-17 (Shepherd run 4)_
 | Shockwave (ground-pound radial burst) | Done | #276 |
 | Frost Nova (expanding ice ring) | Done | #278 |
 | Chain Whip (multi-segment melee sweep arc) | Active | #281 |
-| Lightning Staff (piercing electric beam) | Active | #285 |
+| Lightning Staff (piercing electric beam) | Done | #285 |
+| Scythe (sweeping arc melee, all in front) | Active | #290 |
 
 ## Upgrade System
 
@@ -117,7 +118,10 @@ _Last updated: 2026-03-17 (Shepherd run 4)_
 | Haste (speed burst on kill streak) | Done | #275 |
 | Dodge Roll (input-triggered roll + iframes) | Done | #282 |
 | Necromancy (slain enemies rise as skeletons) | Done | #284 |
-| Momentum (kill streak stacking speed boost) | Active | #286 |
+| Momentum (kill streak stacking speed boost) | Done | #286 |
+| Magnet Radius (XP gem pickup range) | Done | #289 |
+| Explosive Death (AoE explosion on kill) | Active | #291 |
+| Poison Touch (DoT on contact) | Active | #292 |
 
 ## VFX and Polish
 
@@ -131,6 +135,7 @@ _Last updated: 2026-03-17 (Shepherd run 4)_
 | IFrame flash (sprite flicker) | Done | #243 |
 | Screen shake on boss hit | Done | #259 |
 | Hit freeze v2 (singleton, real-time clock) | Done | #271 |
+| Screen blood splatter (red vignette on hit) | Done | #288 |
 
 ## Map and Camera
 
@@ -171,6 +176,7 @@ _Last updated: 2026-03-17 (Shepherd run 4)_
 | High score persistence | Done | #190 |
 | Treasure chests (random weapon/upgrade) | Done | #219 |
 | Magnet item (pull all XP gems) | Done | #242 |
+| System: Pause on focus loss | Done | #287 |
 
 ## Game Feel
 
@@ -210,4 +216,4 @@ _Last updated: 2026-03-17 (Shepherd run 4)_
 | Wave 4 | Content and depth | 17 | 0 | 17 |
 | Wave 5 | Advanced | 9 | 0 | 9 |
 | Wave 6 | Extended passives and weapons | 21 | 0 | 21 |
-| Wave 7 | New feature batches (2026-03-17 runs 1-4) | 6 | 3 | 9 |
+| Wave 7 | New feature batches (runs 1-5) | 9 | 3 | 12 | 6 | 3 | 9 |

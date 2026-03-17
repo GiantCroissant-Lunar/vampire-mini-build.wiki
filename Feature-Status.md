@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-18 (Shepherd run 16)_
+_Last updated: 2026-03-18 (Shepherd run 17)_
 
 ## Pipeline Status
 
@@ -15,15 +15,16 @@ Shepherd run 11 (2026-03-17): Pipeline starved (0 open agent issues). CI healthy
 Shepherd run 12 (2026-03-18): Pipeline was starved (0 open agent issues). Issues #310-#318 all closed (Cursed Blood, Adrenaline Rush, Lightning Whip, Local Leaderboard, Character Select, Ghost Form, New Game+, Wave Clear Bonus, Rebirth). Deleted all 9 stale branches from private repo (issues 310-318). Created 3 new issues: #319 (System: Time warp zones), #320 (Weapon: Crossbow), #321 (UI: Run timer with milestone alerts). CI healthy - last integration build: success. No stuck/agent-retried issues.
 Shepherd run 13 (2026-03-18): Pipeline was starved (0 open agent issues). Issues #319 (Time warp zones), #320 (Crossbow), #321 (Run timer) all closed. All 30 original backlog items (Waves 3-5) are now done. Deleted 3 stale branches from private repo. Created 3 new Wave 6 issues: #322 (Passive: Blood Frenzy - stacking damage per consecutive hit), #323 (UI: Floating Damage Total - cumulative run damage HUD corner), #324 (Weapon: Plague Doctor - spreading poison cloud that hops between enemies). CI healthy - last integration build: success. No stuck/agent-retried issues.
 Shepherd run 14 (2026-03-18): Pipeline starved (0 open agent issues). All prescribed Waves 3-7 backlog exhausted. 8 stale branches deleted from private repo (issues 326-333, all closed). Created 3 new original issues: #334 (Weapon: Boomerang Axe — thrown axe returns to player, damages through), #335 (System: Shrine of Power — map buff interactable with 3 random buffs and cooldown), #336 (Passive: Formation Shield — 3 orbiting shield orbs block enemy projectiles). CI healthy — integration build passing. No stuck/agent-retried issues.
+Shepherd run 17 (2026-03-18): Pipeline starved (0 open agent issues). Issues #337-342 all closed (Toxic Cloud, Curse of Weakness, Spellblade, Void Rift, Overcharge, Altar of Sacrifice). Deleted 6 stale branches from private repo. CI healthy - last integration build: success. Created 3 new Wave 17 issues: #343 (Weapon: Spectral Sword), #344 (Passive: Overclock), #345 (UI: Run Objectives Panel). Pipeline now has 3 open agent issues.
 Shepherd run 15 (2026-03-18): Pipeline starved (0 open agent issues). Issues #334 (Boomerang Axe), #335 (Shrine of Power), #336 (Formation Shield) all closed. Deleted 3 stale branches from private repo. CI healthy - last integration build: success. No stuck/agent-retried issues. Created 3 new Wave 13 issues: #337 (Weapon: Toxic Cloud - area-denial poison cloud), #338 (System: Curse of Weakness - periodic 50pct damage debuff), #339 (Passive: Spellblade - melee hits proc random weapon effect at half damage).
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #337 | Weapon: Toxic Cloud — area-denial poison cloud | agent |
-| #338 | System: Curse of Weakness — periodic damage debuff | agent |
-| #339 | Passive: Spellblade — melee hits trigger random weapon effect | agent |
+| #343 | Weapon: Spectral Sword — forward-lunge melee that teleports player to target | agent |
+| #344 | Passive: Overclock — reduces weapon cooldown based on kill count milestone | agent |
+| #345 | UI: Run objectives panel — show 3 active objectives with live progress bars | agent |
 
 ## Core Gameplay
 
@@ -251,4 +252,5 @@ Shepherd run 15 (2026-03-18): Pipeline starved (0 open agent issues). Issues #33
 | Wave 13 | Blood Frenzy, Floating Damage, Plague Doctor | 3 | 0 | 3 |
 | Wave 14 | Boomerang Axe, Shrine of Power, Formation Shield | 3 | 0 | 3 |
 | Wave 15 | Toxic Cloud, Curse of Weakness, Spellblade | 3 | 0 | 3 |
-| Wave 16 | Void Rift, Overcharge, Altar of Sacrifice | 0 | 3 | 3 |
+| Wave 16 | Void Rift, Overcharge, Altar of Sacrifice | 3 | 0 | 3 |
+| Wave 17 | Spectral Sword, Overclock, Run Objectives Panel | 0 | 3 | 3 |

@@ -50,7 +50,8 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Flamethrower (cone continuous damage) | ✅ Merged | #227 | — |
 | Chain Lightning (arc between enemies) | ✅ Merged | #239 | — |
 | Saw Blade (slow spinning, DOT) | ✅ Merged | #256 | GLM |
-| Summon Familiar (orbiting spirit companion) | 🆕 Queued | #261 | — |
+| Summon Familiar (orbiting spirit companion) | ✅ Merged | #261 | — |
+| Boomerang Dagger (returns to player) | 🆕 Queued | #264 | — |
 
 ## Upgrade System
 
@@ -74,7 +75,7 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | System: Difficulty scaling | ✅ Merged | #235 | — |
 | System: New Game+ (carry-over passive) | ✅ Merged | #238 | — |
 | Run summary screen (kills/dmg/XP/time) | ✅ Merged | #255 | — |
-| Score multiplier (kill combo → score boost) | 🆕 Queued | #263 | — |
+| Score multiplier (kill combo → score boost) | ✅ Merged | #263 | — |
 
 ## Passives
 
@@ -90,7 +91,8 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Area of Effect boost | ✅ Merged | #257 | — |
 | Critical Hit (chance for 2x damage) | ✅ Merged | #258 | — |
 | Shield (invincibility bubble on hit) | ✅ Merged | #260 | — |
-| Multishot (extra parallel projectiles) | 🆕 Queued | #262 | — |
+| Multishot (extra parallel projectiles) | ✅ Merged | #262 | — |
+| Gold Magnet (auto-collect score coins) | 🆕 Queued | #265 | — |
 
 ## VFX & Polish (Wave 3+)
 
@@ -138,6 +140,7 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | UI: Kill feed (scrolling kill log) | ✅ Merged | #240 | — |
 | UI: Mini boss health bar | ✅ Merged | #241 | — |
 | UI: Wave announcement banner | ✅ Merged | #236 | — |
+| UI: Damage type indicators (color-coded) | 🆕 Queued | #266 | — |
 
 ## Pickups & Quality of Life
 
@@ -186,4 +189,5 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Wave 4 | Content & depth | 17 | 0 | 17 |
 | Wave 5 | Advanced | 9 | 0 | 9 |
 | Wave 6 | Extended passives & weapons | 14 | 0 | 14 |
-| Wave 7 | New systems | 0 | 3 active | 3 |
+| Wave 7 | Final queued batch | 3 | 0 | 3 |
+| Wave 8 | New content | 0 | 3 active | 3 |

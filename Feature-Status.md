@@ -1,19 +1,20 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 7)_
+_Last updated: 2026-03-17 (Shepherd run 8)_
 
 ## Pipeline Status
 
 Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried label. Root cause: agent created both MiniMap.cs and Minimap.cs (case-sensitive duplicate on Linux = NETSDK1022 error). Added targeted fix comment and re-triggered. Deleted 5 stale branches (closed #296-#300). Created 3 new issues: #301 (Passive: Movement speed boost), #302 (Passive: Cooldown reduction), #303 (Passive: Luck). Pipeline now has 4 open agent issues.
 
+Shepherd run 8 (2026-03-17): All prior agent issues closed (#295/#301/#302/#303). Deleted 4 stale branches. CI healthy (last integration build: success). Created 3 new Wave 6 issues: #304 (Weapon: Black Hole), #305 (Passive: Glass Cannon), #306 (Enemies: Ghost). Pipeline has 3 open agent issues.
+
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #295 | UI: Mini-map -- radar overlay | agent |
-| #301 | Passive: Movement speed boost | agent |
-| #302 | Passive: Cooldown reduction | agent |
-| #303 | Passive: Luck | agent |
+| #304 | Weapon: Black Hole (gravity well) | agent |
+| #305 | Passive: Glass Cannon (+dmg, -HP) | agent |
+| #306 | Enemies: Ghost (phasing, flicker) | agent |
 
 ## Core Gameplay
 
@@ -41,6 +42,7 @@ Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried labe
 | Ranged enemy (shoots projectiles) | Done | #216 |
 | Boss: Necromancer (summons, teleport) | Done | #217 |
 | Enemies: Swarm type (10+ tiny fast) | Done | #229 |
+| Enemies: Ghost (phasing, flicker) | Active | #306 |
 
 ## Weapon System
 
@@ -73,6 +75,7 @@ Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried labe
 | Lightning Staff (piercing electric beam) | Done | #285 |
 | Scythe (sweeping arc melee, all in front) | Done | #298 |
 | Meteor Shower (falling projectiles) | Done | #300 |
+| Black Hole (gravity well, pulls enemies) | Active | #304 |
 
 ## Upgrade System
 
@@ -128,6 +131,7 @@ Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried labe
 | Explosive Death (AoE explosion on kill) | Done | #291 |
 | Poison Touch (DoT on contact) | Done | #292 |
 | Reaper (bonus XP scales with kill streak) | Done | #299 |
+| Glass Cannon (+50% damage, -30% max HP) | Active | #305 |
 
 ## VFX and Polish
 
@@ -224,4 +228,5 @@ Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried labe
 | Wave 4 | Content and depth | 17 | 0 | 17 |
 | Wave 5 | Advanced | 9 | 0 | 9 |
 | Wave 6 | Extended passives and weapons | 21 | 0 | 21 |
-| Wave 7 | New feature batches (runs 1-7) | 18 | 4 | 22 |
+| Wave 7 | New feature batches (runs 1-8) | 18 | 0 | 18 |
+| Wave 8 | Ghost, Black Hole, Glass Cannon | 0 | 3 | 3 |

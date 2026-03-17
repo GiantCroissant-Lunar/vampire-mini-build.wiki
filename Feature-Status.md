@@ -1,18 +1,18 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 5)_
+_Last updated: 2026-03-17 (Shepherd run 6)_
 
 ## Pipeline Status
 
-3 new agent issues created this run: #284 (Necromancy - completed immediately by Qwen), #285 (Lightning Staff), #286 (Momentum). 2 stale branches deleted (issues 282-283 closed). Pipeline has 3 open agent issues: #281, #285, #286.
+Shepherd run 6 (2026-03-17): Issue #295 (Mini-map) re-triggered after NETSDK1022 csproj duplicate fix. Created 2 new issues: #299 (Passive: Reaper) and #300 (Weapon: Meteor Shower). Deleted 2 stale branches (closed #293, #294). Pipeline has 3 open agent issues: #295, #299, #300.
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #281 | Weapon: Chain Whip -- multi-segment melee sweep arc | agent |
-| #285 | Weapon: Lightning Staff -- piercing beam toward enemy cluster | agent |
-| #286 | Passive: Momentum -- kill streak grants stacking speed boost | agent |
+| #295 | UI: Mini-map -- radar overlay showing player and nearby enemy positions | agent |
+| #299 | Passive: Reaper -- bonus XP from kills scales with current kill streak | agent |
+| #300 | Weapon: Meteor Shower -- calls down falling projectiles at random positions | agent |
 
 ## Core Gameplay
 

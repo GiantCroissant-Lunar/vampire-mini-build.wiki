@@ -1,18 +1,18 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 5)_
+_Last updated: 2026-03-18 (Shepherd run 6)_
 
 ## Pipeline Status
 
-3 new agent issues created this run: #284 (Necromancy - completed immediately by Qwen), #285 (Lightning Staff), #286 (Momentum). 2 stale branches deleted (issues 282-283 closed). Pipeline has 3 open agent issues: #281, #285, #286.
+3 new agent issues created this run: #334 (Weapon: Boomerang Axe), #335 (System: Shrine of Power), #336 (Passive: Formation Shield). 8 stale branches deleted from private repo (issues 326-333 all closed). Pipeline has 3 open agent issues. CI is healthy — integration build passing.
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #281 | Weapon: Chain Whip -- multi-segment melee sweep arc | agent |
-| #285 | Weapon: Lightning Staff -- piercing beam toward enemy cluster | agent |
-| #286 | Passive: Momentum -- kill streak grants stacking speed boost | agent |
+| #334 | Weapon: Boomerang Axe — spinning thrown weapon that returns to player | agent |
+| #335 | System: Shrine of Power — interactable map buff object | agent |
+| #336 | Passive: Formation Shield — orbiting shield orbs block enemy projectiles | agent |
 
 ## Core Gameplay
 

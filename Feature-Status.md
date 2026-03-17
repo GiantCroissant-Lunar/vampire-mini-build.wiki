@@ -1,18 +1,30 @@
 # Feature Status
 
-_Last updated: 2026-03-18 (Shepherd run 6)_
+_Last updated: 2026-03-18 (Shepherd run 13)_
 
 ## Pipeline Status
 
-3 new agent issues created this run: #334 (Weapon: Boomerang Axe), #335 (System: Shrine of Power), #336 (Passive: Formation Shield). 8 stale branches deleted from private repo (issues 326-333 all closed). Pipeline has 3 open agent issues. CI is healthy — integration build passing.
+Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried label. Root cause: agent created both MiniMap.cs and Minimap.cs (case-sensitive duplicate on Linux = NETSDK1022 error). Added targeted fix comment and re-triggered. Deleted 5 stale branches (closed #296-#300). Created 3 new issues: #301 (Passive: Movement speed boost), #302 (Passive: Cooldown reduction), #303 (Passive: Luck). Pipeline now has 4 open agent issues.
+
+Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issues #304 (Black Hole), #305 (Glass Cannon), #306 (Ghost) all closed and branches deleted (0 commits ahead of main). Created 3 new issues: #308 (System: Prestige mode), #309 (Weapon: Pendulum Blade), #310 (Passive: Cursed Blood). CI healthy — last integration build: success.
+
+Shepherd run 10 (2026-03-17): Issue #310 (Passive: Cursed Blood) found with agent-retried label — 2 agent failures (GLM). Root cause: agents used GetNode(NodePath) passing the type name instead of GetNode(PlayerPath) (the property name), and signal connections missing Callable.From(). Added exact fix comment and re-triggered by cycling agent label. Deleted 3 stale branches (#307, #308, #309 — all closed). Created 2 new issues: #311 (Passive: Adrenaline Rush), #312 (Weapon: Lightning Whip). Pipeline refilled to 3 open agent issues.
+
+Shepherd run 11 (2026-03-17): Pipeline starved (0 open agent issues). CI healthy. Created 3 new Wave 8 issues: #313 (Local leaderboard), #314 (Character select screen), #315 (Ghost Form passive). Pipeline now has 3 open agent issues.
+
+Shepherd run 12 (2026-03-18): Pipeline was starved (0 open agent issues). Issues #310-#318 all closed (Cursed Blood, Adrenaline Rush, Lightning Whip, Local Leaderboard, Character Select, Ghost Form, New Game+, Wave Clear Bonus, Rebirth). Deleted all 9 stale branches from private repo (issues 310-318). Created 3 new issues: #319 (System: Time warp zones), #320 (Weapon: Crossbow), #321 (UI: Run timer with milestone alerts). CI healthy - last integration build: success. No stuck/agent-retried issues.
+Shepherd run 13 (2026-03-18): Pipeline was starved (0 open agent issues). Issues #319 (Time warp zones), #320 (Crossbow), #321 (Run timer) all closed. All 30 original backlog items (Waves 3-5) are now done. Deleted 3 stale branches from private repo. Created 3 new Wave 6 issues: #322 (Passive: Blood Frenzy - stacking damage per consecutive hit), #323 (UI: Floating Damage Total - cumulative run damage HUD corner), #324 (Weapon: Plague Doctor - spreading poison cloud that hops between enemies). CI healthy - last integration build: success. No stuck/agent-retried issues.
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #334 | Weapon: Boomerang Axe — spinning thrown weapon that returns to player | agent |
-| #335 | System: Shrine of Power — interactable map buff object | agent |
-| #336 | Passive: Formation Shield — orbiting shield orbs block enemy projectiles | agent |
+| #319 | System: Time warp zones (slow-motion areas) | closed |
+| #320 | Weapon: Crossbow (piercing bolt, long reload) | closed |
+| #321 | UI: Run timer with milestone alerts | closed |
+| #322 | Passive: Blood Frenzy (stacking damage on hit) | agent |
+| #323 | UI: Floating Damage Total (run-total HUD) | agent |
+| #324 | Weapon: Plague Doctor (contagion poison cloud) | agent |
 
 ## Core Gameplay
 
@@ -40,6 +52,7 @@ _Last updated: 2026-03-18 (Shepherd run 6)_
 | Ranged enemy (shoots projectiles) | Done | #216 |
 | Boss: Necromancer (summons, teleport) | Done | #217 |
 | Enemies: Swarm type (10+ tiny fast) | Done | #229 |
+| Enemies: Ghost (phasing, flicker) | Done | #306 |
 
 ## Weapon System
 
@@ -68,9 +81,12 @@ _Last updated: 2026-03-18 (Shepherd run 6)_
 | Graviton Pulse (AOE pull burst) | Done | #272 |
 | Shockwave (ground-pound radial burst) | Done | #276 |
 | Frost Nova (expanding ice ring) | Done | #278 |
-| Chain Whip (multi-segment melee sweep arc) | Active | #281 |
+| Chain Whip (multi-segment melee sweep arc) | Done | #281 |
 | Lightning Staff (piercing electric beam) | Done | #285 |
-| Scythe (sweeping arc melee, all in front) | Active | #290 |
+| Scythe (sweeping arc melee, all in front) | Done | #298 |
+| Meteor Shower (falling projectiles) | Done | #300 |
+| Black Hole (gravity well, pulls enemies) | Done | #304 |
+| Lightning Whip (chained lightning jumps) | Active | #312 |
 
 ## Upgrade System
 
@@ -104,9 +120,12 @@ _Last updated: 2026-03-18 (Shepherd run 6)_
 |--------|--------|--------|
 | Health regeneration | Done | #198 |
 | Armor (flat damage reduction) | Done | #203 |
-| Movement speed boost | Done | #209 |
-| Cooldown reduction | Done | #213 |
-| Luck (gem drop + rare upgrade bias) | Done | #214 |
+| Movement speed boost v1 | Done | #209 |
+| Movement speed boost v2 | Done | #301 |
+| Cooldown reduction v1 | Done | #213 |
+| Cooldown reduction v2 | Done | #302 |
+| Luck v1 (gem drop + rare upgrade bias) | Done | #214 |
+| Luck v2 | Done | #303 |
 | Thorns (reflect contact damage) | Done | #220 |
 | Vampirism (heal on kill) | Done | #231 |
 | Area of Effect boost | Done | #257 |
@@ -120,8 +139,12 @@ _Last updated: 2026-03-18 (Shepherd run 6)_
 | Necromancy (slain enemies rise as skeletons) | Done | #284 |
 | Momentum (kill streak stacking speed boost) | Done | #286 |
 | Magnet Radius (XP gem pickup range) | Done | #289 |
-| Explosive Death (AoE explosion on kill) | Active | #291 |
-| Poison Touch (DoT on contact) | Active | #292 |
+| Explosive Death (AoE explosion on kill) | Done | #291 |
+| Poison Touch (DoT on contact) | Done | #292 |
+| Reaper (bonus XP scales with kill streak) | Done | #299 |
+| Glass Cannon (+50% damage, -30% max HP) | Done | #305 |
+| Cursed Blood (damage boost on hit) | Active (re-triggered) | #310 |
+| Adrenaline Rush (5 kills = invincibility) | Active | #311 |
 
 ## VFX and Polish
 
@@ -136,6 +159,7 @@ _Last updated: 2026-03-18 (Shepherd run 6)_
 | Screen shake on boss hit | Done | #259 |
 | Hit freeze v2 (singleton, real-time clock) | Done | #271 |
 | Screen blood splatter (red vignette on hit) | Done | #288 |
+| Level-up flash v2 | Done | #297 |
 
 ## Map and Camera
 
@@ -177,6 +201,7 @@ _Last updated: 2026-03-18 (Shepherd run 6)_
 | Treasure chests (random weapon/upgrade) | Done | #219 |
 | Magnet item (pull all XP gems) | Done | #242 |
 | System: Pause on focus loss | Done | #287 |
+| System: Loot table system | Done | #296 |
 
 ## Game Feel
 
@@ -196,6 +221,8 @@ _Last updated: 2026-03-18 (Shepherd run 6)_
 | Daily challenge seed | Done | #233 |
 | Relic system | Done | #234 |
 | Spell Echo (chance to cast weapon twice) | Done | #279 |
+| Prestige mode (persistent stat boosts) | Done | #308 |
+| Pendulum Blade (accelerating swing arc) | Done | #309 |
 
 ## Addons
 
@@ -216,4 +243,7 @@ _Last updated: 2026-03-18 (Shepherd run 6)_
 | Wave 4 | Content and depth | 17 | 0 | 17 |
 | Wave 5 | Advanced | 9 | 0 | 9 |
 | Wave 6 | Extended passives and weapons | 21 | 0 | 21 |
-| Wave 7 | New feature batches (runs 1-5) | 9 | 3 | 12 | 6 | 3 | 9 |
+| Wave 7 | New feature batches (runs 1-8) | 18 | 0 | 18 |
+| Wave 8 | Ghost, Black Hole, Glass Cannon | 3 | 0 | 3 |
+| Wave 9 | Prestige, Pendulum Blade, Cursed Blood | 2 | 1 | 3 |
+| Wave 10 | Cursed Blood fix, Adrenaline Rush, Lightning Whip | 0 | 3 | 3 |

@@ -48,7 +48,10 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Knife (short-range stab) | ✅ Merged | #208 | GLM |
 | Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
 | Flamethrower (cone continuous damage) | ✅ Merged | #227 | — |
-| Orbital Shield (rotating blocking orbs) | 🆕 Queued | #268 | — |
+| Chain Lightning (arc between enemies) | ✅ Merged | #239 | — |
+| Saw Blade (slow spinning, DOT) | ✅ Merged | #256 | GLM |
+| Summon Familiar (orbiting spirit companion) | ✅ Merged | #261 | — |
+| Boomerang Dagger (returns to player) | 🆕 Queued | #264 | — |
 
 ## Upgrade System
 
@@ -69,6 +72,10 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Title screen | ✅ Merged | #178 | Qwen |
 | Level up (XP threshold → upgrade choice) | ✅ Merged | #192 | — |
 | Integration: all systems wired | ✅ Merged | #206 | — |
+| System: Difficulty scaling | ✅ Merged | #235 | — |
+| System: New Game+ (carry-over passive) | ✅ Merged | #238 | — |
+| Run summary screen (kills/dmg/XP/time) | ✅ Merged | #255 | — |
+| Score multiplier (kill combo → score boost) | ✅ Merged | #263 | — |
 
 ## Passives
 
@@ -81,8 +88,13 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Luck (gem drop + rare upgrade bias) | ✅ Merged | #214 | — |
 | Thorns (reflect contact damage) | ✅ Merged | #220 | — |
 | Vampirism (heal on kill) | ✅ Merged | #231 | — |
+| Area of Effect boost | ✅ Merged | #257 | — |
+| Critical Hit (chance for 2x damage) | ✅ Merged | #258 | — |
+| Shield (invincibility bubble on hit) | ✅ Merged | #260 | — |
+| Multishot (extra parallel projectiles) | ✅ Merged | #262 | — |
+| Gold Magnet (auto-collect score coins) | 🆕 Queued | #265 | — |
 
-## VFX & Polish (Wave 3)
+## VFX & Polish (Wave 3+)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
@@ -90,8 +102,11 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Level-up flash | ✅ Merged | #207 | Kimi |
 | Weapon pickup glow | ✅ Merged | #210 | — |
 | VFX: Trail renderer | ✅ Merged | #232 | — |
+| VFX: Hit freeze (50ms timescale pause) | ✅ Merged | #237 | — |
+| VFX: IFrame flash (sprite flicker) | ✅ Merged | #243 | — |
+| VFX: Screen shake on boss hit | ✅ Merged | #259 | — |
 
-## Map & Camera (Wave 3)
+## Map & Camera (Wave 3+)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
@@ -122,8 +137,10 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
 | DPS meter (rolling damage display) | ✅ Merged | #218 | — |
 | Bestiary (enemy encyclopedia) | ✅ Merged | #230 | — |
+| UI: Kill feed (scrolling kill log) | ✅ Merged | #240 | — |
+| UI: Mini boss health bar | ✅ Merged | #241 | — |
+| UI: Wave announcement banner | ✅ Merged | #236 | — |
 | UI: Damage type indicators (color-coded) | 🆕 Queued | #266 | — |
-| UI: Enemy health bars (floating HP bar) | 🆕 Queued | #267 | — |
 
 ## Pickups & Quality of Life
 
@@ -134,8 +151,9 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Kill counter + stats tracking | ✅ Merged | #189 | — |
 | High score persistence | ✅ Merged | #190 | — |
 | Treasure chests (random weapon/upgrade) | ✅ Merged | #219 | — |
+| System: Magnet item (pull all XP gems) | ✅ Merged | #242 | — |
 
-## Game Feel (Wave 4)
+## Game Feel (Wave 4+)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
@@ -151,26 +169,6 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Boss: Giant Slime (splits on death) | ✅ Merged | #228 | — |
 | System: Daily challenge seed | ✅ Merged | #233 | — |
 | System: Relic system | ✅ Merged | #234 | — |
-| Score multiplier | ✅ Merged | — | — |
-| Passive: Multishot | ✅ Merged | — | — |
-| Weapon: Boomerang Dagger | ✅ Merged | — | — |
-| Weapon: Saw Blade | ✅ Merged | — | — |
-| Weapon: Summon Familiar | ✅ Merged | — | — |
-| Passive: Shield (invincibility bubble) | ✅ Merged | — | — |
-| VFX: Screen shake on boss hit | ✅ Merged | — | — |
-| Passive: Critical Hit | ✅ Merged | — | — |
-| Passive: AoE boost | ✅ Merged | — | — |
-| UI: Run summary screen | ✅ Merged | — | — |
-| UI: Kill feed | ✅ Merged | — | — |
-| UI: Mini boss health bar | ✅ Merged | — | — |
-| Weapon: Chain Lightning | ✅ Merged | — | — |
-| System: New Game+ mode | ✅ Merged | — | — |
-| UI: Wave announcement banner | ✅ Merged | — | — |
-| VFX: Hit freeze | ✅ Merged | — | — |
-| System: Difficulty scaling | ✅ Merged | — | — |
-| Passive: Gold Magnet | ✅ Merged | — | — |
-| System: Magnet item | ✅ Merged | — | — |
-| VFX: Invincibility frame flash | ✅ Merged | — | — |
 
 ## Addons
 
@@ -183,12 +181,13 @@ _Last updated: 2026-03-17 (Shepherd run)_
 
 ## Wave Progress Summary
 
-| Wave | Theme | Done | In Queue | Total |
-|------|-------|------|----------|-------|
+| Wave | Theme | Done | Active | Total |
+|------|-------|------|--------|-------|
 | Wave 1 | Core systems | 20 | 0 | 20 |
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 13 | 0 | 13 |
 | Wave 4 | Content & depth | 17 | 0 | 17 |
-| Wave 5+ | Advanced & misc | 25 | 3 active | 28 |
-
-**Pipeline status (2026-03-17):** 3 open agent issues (#266, #267, #268) — pipeline healthy
+| Wave 5 | Advanced | 9 | 0 | 9 |
+| Wave 6 | Extended passives & weapons | 14 | 0 | 14 |
+| Wave 7 | Final queued batch | 3 | 0 | 3 |
+| Wave 8 | New content | 0 | 3 active | 3 |

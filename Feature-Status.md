@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 2)_
+_Last updated: 2026-03-17 (Shepherd run 3)_
 
 ## Pipeline Status
 
@@ -181,6 +181,9 @@ _Last updated: 2026-03-17 (Shepherd run 2)_
 | Daily challenge seed | Done | #233 |
 | Relic system | Done | #234 |
 | Endless Mode (infinite difficulty scaling) | Done | #274 |
+| Weapon: Chain Whip (multi-segment melee arc) | 🆕 Queued | #281 |
+| Passive: Dodge Roll (roll + iframes) | 🆕 Queued | #282 |
+| System: Kill Streak Tracker (counter + multiplier) | 🆕 Queued | #283 |
 
 ## Addons
 
@@ -203,3 +206,4 @@ _Last updated: 2026-03-17 (Shepherd run 2)_
 | Wave 6 | Extended passives and weapons | 17 | 0 | 17 |
 | Wave 7 | New feature batch (2026-03-17) | 0 | 3 | 3 |
 | Wave 8 | New feature batch (2026-03-17 run 2) | 0 | 3 | 3 |
+| Wave 9 | New feature batch (2026-03-17 run 3) | 0 | 3 | 3 |

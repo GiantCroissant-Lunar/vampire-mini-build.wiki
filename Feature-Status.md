@@ -1,18 +1,18 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run)_
+_Last updated: 2026-03-17 (Shepherd run 2)_
 
 ## Pipeline Status
 
-3 new agent issues created this run: #269, #270, #271
+3 new agent issues created this run: #275, #276, #277. 6 stale branches deleted from private repo (issues 269–274 all closed).
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #269 | System: New Game+ mode - carry over one passive upgrade between runs | agent |
-| #270 | UI: Wave announcement banner - full-width text overlay on wave start | agent |
-| #271 | VFX: Hit freeze - brief 50ms time-scale pause on elite/boss kill | agent |
+| #275 | Passive: Haste — temporary speed burst triggered on kill streak | agent |
+| #276 | Weapon: Shockwave — ground-pound radial burst on cooldown | agent |
+| #277 | UI: Heatmap overlay — visualize enemy density with color gradient | agent |
 
 ## Core Gameplay
 
@@ -65,6 +65,8 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Summon Familiar (orbiting spirit companion) | Done | #261 |
 | Boomerang Dagger (returns to player) | Done | #264 |
 | Orbital Shield (rotating projectile shields) | Done | #268 |
+| Graviton Pulse (AOE pull burst) | Done | #272 |
+| Shockwave (ground-pound radial burst) | Active | #276 |
 
 ## Upgrade System
 
@@ -89,7 +91,7 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | System: New Game+ v1 (carry-over passive) | Done | #238 |
 | Run summary screen (kills/dmg/XP/time) | Done | #255 |
 | Score multiplier (kill combo to score boost) | Done | #263 |
-| System: New Game+ v2 (singleton + UI choice) | In Progress | #269 |
+| System: New Game+ v2 (singleton + UI choice) | Done | #269 |
 
 ## Passives
 
@@ -107,6 +109,8 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Shield (invincibility bubble on hit) | Done | #260 |
 | Multishot (extra parallel projectiles) | Done | #262 |
 | Gold Magnet (auto-collect score coins) | Done | #265 |
+| Berserker (damage scales with missing HP) | Done | #273 |
+| Haste (speed burst on kill streak) | Active | #275 |
 
 ## VFX and Polish
 
@@ -119,7 +123,7 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Hit freeze v1 | Done | #237 |
 | IFrame flash (sprite flicker) | Done | #243 |
 | Screen shake on boss hit | Done | #259 |
-| Hit freeze v2 (singleton, real-time clock) | In Progress | #271 |
+| Hit freeze v2 (singleton, real-time clock) | Done | #271 |
 
 ## Map and Camera
 
@@ -146,7 +150,8 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Wave announcement banner v1 | Done | #236 |
 | Damage type indicators (color-coded) | Done | #266 |
 | Enemy health bars (above each enemy) | Done | #267 |
-| Wave announcement banner v2 (state machine) | In Progress | #270 |
+| Wave announcement banner v2 (state machine) | Done | #270 |
+| Heatmap overlay (enemy density visualizer) | Active | #277 |
 
 ## Pickups and Quality of Life
 
@@ -175,6 +180,7 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Boss: Giant Slime (splits on death) | Done | #228 |
 | Daily challenge seed | Done | #233 |
 | Relic system | Done | #234 |
+| Endless Mode (infinite difficulty scaling) | Done | #274 |
 
 ## Addons
 
@@ -196,3 +202,4 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Wave 5 | Advanced | 9 | 0 | 9 |
 | Wave 6 | Extended passives and weapons | 17 | 0 | 17 |
 | Wave 7 | New feature batch (2026-03-17) | 0 | 3 | 3 |
+| Wave 8 | New feature batch (2026-03-17 run 2) | 0 | 3 | 3 |

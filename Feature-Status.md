@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-16 (Shepherd run ~12:40)_
+_Last updated: 2026-03-17 (Shepherd run)_
 
 ## Core Gameplay
 
@@ -47,7 +47,8 @@ _Last updated: 2026-03-16 (Shepherd run ~12:40)_
 | Bible (orbiting books) | ✅ Merged | #202 | — |
 | Knife (short-range stab) | ✅ Merged | #208 | GLM |
 | Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
-| Flamethrower (cone continuous damage) | 🔄 Retrying | #227 | GLM retry |
+| Flamethrower (cone continuous damage) | ✅ Merged | #227 | — |
+| Orbital Shield (rotating blocking orbs) | 🆕 Queued | #268 | — |
 
 ## Upgrade System
 
@@ -119,8 +120,10 @@ _Last updated: 2026-03-16 (Shepherd run ~12:40)_
 | Audio manager (BGM + SFX) | ✅ Merged | #186 | — |
 | Minimap (player + enemy dots) | ✅ Merged | #191 | — |
 | Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
-| DPS meter (rolling damage display) | 🔄 Retrying | #218 | GLM retry |
-| Bestiary (enemy encyclopedia) | 🔄 Retrying | #230 | GLM retry |
+| DPS meter (rolling damage display) | ✅ Merged | #218 | — |
+| Bestiary (enemy encyclopedia) | ✅ Merged | #230 | — |
+| UI: Damage type indicators (color-coded) | 🆕 Queued | #266 | — |
+| UI: Enemy health bars (floating HP bar) | 🆕 Queued | #267 | — |
 
 ## Pickups & Quality of Life
 
@@ -139,15 +142,35 @@ _Last updated: 2026-03-16 (Shepherd run ~12:40)_
 | Combo counter (kill chain XP multiplier) | ✅ Merged | #222 | — |
 | Audio: Hit sound variations (3-4 impacts) | ✅ Merged | #224 | — |
 
-## Advanced Systems (Wave 5)
+## Advanced Systems (Wave 5+)
 
 | System | Status | Issues | Agent |
 |--------|--------|--------|-------|
 | Achievement tracker (milestones) | ✅ Merged | #225 | — |
 | Map: Destructible props (barrels/crates) | ✅ Merged | #226 | — |
 | Boss: Giant Slime (splits on death) | ✅ Merged | #228 | — |
-| System: Daily challenge seed | 🆕 Queued | #233 | — |
-| System: Relic system | 🆕 Queued | #234 | — |
+| System: Daily challenge seed | ✅ Merged | #233 | — |
+| System: Relic system | ✅ Merged | #234 | — |
+| Score multiplier | ✅ Merged | — | — |
+| Passive: Multishot | ✅ Merged | — | — |
+| Weapon: Boomerang Dagger | ✅ Merged | — | — |
+| Weapon: Saw Blade | ✅ Merged | — | — |
+| Weapon: Summon Familiar | ✅ Merged | — | — |
+| Passive: Shield (invincibility bubble) | ✅ Merged | — | — |
+| VFX: Screen shake on boss hit | ✅ Merged | — | — |
+| Passive: Critical Hit | ✅ Merged | — | — |
+| Passive: AoE boost | ✅ Merged | — | — |
+| UI: Run summary screen | ✅ Merged | — | — |
+| UI: Kill feed | ✅ Merged | — | — |
+| UI: Mini boss health bar | ✅ Merged | — | — |
+| Weapon: Chain Lightning | ✅ Merged | — | — |
+| System: New Game+ mode | ✅ Merged | — | — |
+| UI: Wave announcement banner | ✅ Merged | — | — |
+| VFX: Hit freeze | ✅ Merged | — | — |
+| System: Difficulty scaling | ✅ Merged | — | — |
+| Passive: Gold Magnet | ✅ Merged | — | — |
+| System: Magnet item | ✅ Merged | — | — |
+| VFX: Invincibility frame flash | ✅ Merged | — | — |
 
 ## Addons
 
@@ -160,10 +183,12 @@ _Last updated: 2026-03-16 (Shepherd run ~12:40)_
 
 ## Wave Progress Summary
 
-| Wave | Theme | Done | In Queue/Retry | Total |
-|------|-------|------|----------------|-------|
+| Wave | Theme | Done | In Queue | Total |
+|------|-------|------|----------|-------|
 | Wave 1 | Core systems | 20 | 0 | 20 |
 | Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
 | Wave 3 | Polish & content | 13 | 0 | 13 |
-| Wave 4 | Content & depth | 14 | 3 (retrying) | 17 |
-| Wave 5 | Advanced | 3 | 2 new + 0 | 5 |
+| Wave 4 | Content & depth | 17 | 0 | 17 |
+| Wave 5+ | Advanced & misc | 25 | 3 active | 28 |
+
+**Pipeline status (2026-03-17):** 3 open agent issues (#266, #267, #268) — pipeline healthy

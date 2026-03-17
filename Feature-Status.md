@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-18 (Shepherd run 17)_
+_Last updated: 2026-03-18 (Shepherd run 18)_
 
 ## Pipeline Status
 
@@ -16,15 +16,22 @@ Shepherd run 12 (2026-03-18): Pipeline was starved (0 open agent issues). Issues
 Shepherd run 13 (2026-03-18): Pipeline was starved (0 open agent issues). Issues #319 (Time warp zones), #320 (Crossbow), #321 (Run timer) all closed. All 30 original backlog items (Waves 3-5) are now done. Deleted 3 stale branches from private repo. Created 3 new Wave 6 issues: #322 (Passive: Blood Frenzy - stacking damage per consecutive hit), #323 (UI: Floating Damage Total - cumulative run damage HUD corner), #324 (Weapon: Plague Doctor - spreading poison cloud that hops between enemies). CI healthy - last integration build: success. No stuck/agent-retried issues.
 Shepherd run 14 (2026-03-18): Pipeline starved (0 open agent issues). All prescribed Waves 3-7 backlog exhausted. 8 stale branches deleted from private repo (issues 326-333, all closed). Created 3 new original issues: #334 (Weapon: Boomerang Axe — thrown axe returns to player, damages through), #335 (System: Shrine of Power — map buff interactable with 3 random buffs and cooldown), #336 (Passive: Formation Shield — 3 orbiting shield orbs block enemy projectiles). CI healthy — integration build passing. No stuck/agent-retried issues.
 Shepherd run 17 (2026-03-18): Pipeline starved (0 open agent issues). Issues #337-342 all closed (Toxic Cloud, Curse of Weakness, Spellblade, Void Rift, Overcharge, Altar of Sacrifice). Deleted 6 stale branches from private repo. CI healthy - last integration build: success. Created 3 new Wave 17 issues: #343 (Weapon: Spectral Sword), #344 (Passive: Overclock), #345 (UI: Run Objectives Panel). Pipeline now has 3 open agent issues.
+Shepherd run 18 (2026-03-18): Pipeline starved (0 open agent issues). Issues #343-348 all closed (Spectral Sword, Overclock, Run Objectives Panel, Time Warp, Chain Bomb, Floating Kill Text). Deleted 6 stale branches from private repo (issues #343-348). CI healthy - last integration build: success. Created 3 new issues: #349 (Passive: Shadow Clone - mirror attacks at 50% dmg), #350 (System: Difficulty selector - Easy/Normal/Hard), #351 (Passive: Ricochet - projectile bounce to 2nd enemy). Pipeline now has 3 open agent issues.
 Shepherd run 15 (2026-03-18): Pipeline starved (0 open agent issues). Issues #334 (Boomerang Axe), #335 (Shrine of Power), #336 (Formation Shield) all closed. Deleted 3 stale branches from private repo. CI healthy - last integration build: success. No stuck/agent-retried issues. Created 3 new Wave 13 issues: #337 (Weapon: Toxic Cloud - area-denial poison cloud), #338 (System: Curse of Weakness - periodic 50pct damage debuff), #339 (Passive: Spellblade - melee hits proc random weapon effect at half damage).
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #343 | Weapon: Spectral Sword — forward-lunge melee that teleports player to target | agent |
-| #344 | Passive: Overclock — reduces weapon cooldown based on kill count milestone | agent |
-| #345 | UI: Run objectives panel — show 3 active objectives with live progress bars | agent |
+| #343 | Weapon: Spectral Sword — forward-lunge melee that teleports player to target | done |
+| #344 | Passive: Overclock — reduces weapon cooldown based on kill count milestone | done |
+| #345 | UI: Run objectives panel — show 3 active objectives with live progress bars | done |
+| #346 | Passive: Time Warp — kills slow nearby enemies for 2 seconds | done |
+| #347 | Weapon: Chain Bomb — explosive projectile that chains detonations to nearby enemies | done |
+| #348 | UI: Floating kill text — show enemy name above corpse position on kill | done |
+| #349 | Passive: Shadow Clone — summons a shadow duplicate that mirrors weapon attacks at 50% damage | agent |
+| #350 | System: Difficulty selector — Easy/Normal/Hard mode at run start with enemy stat modifiers | agent |
+| #351 | Passive: Ricochet — projectiles bounce to a second nearby enemy on hit | agent |
 
 ## Core Gameplay
 

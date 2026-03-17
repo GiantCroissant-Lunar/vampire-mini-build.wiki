@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-18 (Shepherd run 12)_
+_Last updated: 2026-03-18 (Shepherd run 13)_
 
 ## Pipeline Status
 
@@ -13,14 +13,18 @@ Shepherd run 10 (2026-03-17): Issue #310 (Passive: Cursed Blood) found with agen
 Shepherd run 11 (2026-03-17): Pipeline starved (0 open agent issues). CI healthy. Created 3 new Wave 8 issues: #313 (Local leaderboard), #314 (Character select screen), #315 (Ghost Form passive). Pipeline now has 3 open agent issues.
 
 Shepherd run 12 (2026-03-18): Pipeline was starved (0 open agent issues). Issues #310-#318 all closed (Cursed Blood, Adrenaline Rush, Lightning Whip, Local Leaderboard, Character Select, Ghost Form, New Game+, Wave Clear Bonus, Rebirth). Deleted all 9 stale branches from private repo (issues 310-318). Created 3 new issues: #319 (System: Time warp zones), #320 (Weapon: Crossbow), #321 (UI: Run timer with milestone alerts). CI healthy - last integration build: success. No stuck/agent-retried issues.
+Shepherd run 13 (2026-03-18): Pipeline was starved (0 open agent issues). Issues #319 (Time warp zones), #320 (Crossbow), #321 (Run timer) all closed. All 30 original backlog items (Waves 3-5) are now done. Deleted 3 stale branches from private repo. Created 3 new Wave 6 issues: #322 (Passive: Blood Frenzy - stacking damage per consecutive hit), #323 (UI: Floating Damage Total - cumulative run damage HUD corner), #324 (Weapon: Plague Doctor - spreading poison cloud that hops between enemies). CI healthy - last integration build: success. No stuck/agent-retried issues.
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #319 | System: Time warp zones (slow-motion areas) | agent |
-| #320 | Weapon: Crossbow (piercing bolt, long reload) | agent |
-| #321 | UI: Run timer with milestone alerts | agent |
+| #319 | System: Time warp zones (slow-motion areas) | closed |
+| #320 | Weapon: Crossbow (piercing bolt, long reload) | closed |
+| #321 | UI: Run timer with milestone alerts | closed |
+| #322 | Passive: Blood Frenzy (stacking damage on hit) | agent |
+| #323 | UI: Floating Damage Total (run-total HUD) | agent |
+| #324 | Weapon: Plague Doctor (contagion poison cloud) | agent |
 
 ## Core Gameplay
 

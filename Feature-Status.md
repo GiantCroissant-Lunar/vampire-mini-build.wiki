@@ -1,20 +1,20 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 8)_
+_Last updated: 2026-03-17 (Shepherd run 9)_
 
 ## Pipeline Status
 
 Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried label. Root cause: agent created both MiniMap.cs and Minimap.cs (case-sensitive duplicate on Linux = NETSDK1022 error). Added targeted fix comment and re-triggered. Deleted 5 stale branches (closed #296-#300). Created 3 new issues: #301 (Passive: Movement speed boost), #302 (Passive: Cooldown reduction), #303 (Passive: Luck). Pipeline now has 4 open agent issues.
 
-Shepherd run 8 (2026-03-17): All prior agent issues closed (#295/#301/#302/#303). Deleted 4 stale branches. CI healthy (last integration build: success). Created 3 new Wave 6 issues: #304 (Weapon: Black Hole), #305 (Passive: Glass Cannon), #306 (Enemies: Ghost). Pipeline has 3 open agent issues.
+Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issues #304 (Black Hole), #305 (Glass Cannon), #306 (Ghost) all closed and branches deleted (0 commits ahead of main). Created 3 new issues: #308 (System: Prestige mode), #309 (Weapon: Pendulum Blade), #310 (Passive: Cursed Blood). CI healthy — last integration build: success.
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #304 | Weapon: Black Hole (gravity well) | agent |
-| #305 | Passive: Glass Cannon (+dmg, -HP) | agent |
-| #306 | Enemies: Ghost (phasing, flicker) | agent |
+| #308 | System: Prestige mode (persistent stat boosts) | agent |
+| #309 | Weapon: Pendulum Blade (accelerating arc) | agent |
+| #310 | Passive: Cursed Blood (damage boost on hit) | agent |
 
 ## Core Gameplay
 
@@ -229,4 +229,5 @@ Shepherd run 8 (2026-03-17): All prior agent issues closed (#295/#301/#302/#303)
 | Wave 5 | Advanced | 9 | 0 | 9 |
 | Wave 6 | Extended passives and weapons | 21 | 0 | 21 |
 | Wave 7 | New feature batches (runs 1-8) | 18 | 0 | 18 |
-| Wave 8 | Ghost, Black Hole, Glass Cannon | 0 | 3 | 3 |
+| Wave 8 | Ghost, Black Hole, Glass Cannon | 3 | 0 | 3 |
+| Wave 9 | Prestige, Pendulum Blade, Cursed Blood | 0 | 3 | 3 |

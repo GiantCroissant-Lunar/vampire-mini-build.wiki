@@ -2,180 +2,186 @@
 
 _Last updated: 2026-03-17 (Shepherd run)_
 
+## Pipeline Status
+
+3 new agent issues created this run: #269, #270, #271
+
+## Active Issues (Pipeline)
+
+| # | Title | Label |
+|---|-------|-------|
+| #269 | System: New Game+ mode - carry over one passive upgrade between runs | agent |
+| #270 | UI: Wave announcement banner - full-width text overlay on wave start | agent |
+| #271 | VFX: Hit freeze - brief 50ms time-scale pause on elite/boss kill | agent |
+
 ## Core Gameplay
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| PlayerStats resource | ✅ Merged | #142 | GLM |
-| PlayerController (movement, dash) | ✅ Merged | #144 | GLM |
-| PlayerHealth (HP, iframes, signals) | ✅ Merged | #145 | Kimi |
-| PlayerHud (HP bar, dash cooldown) | ✅ Merged | #146 | Qwen |
-| PlayerLevel (XP, level-up) | ✅ Merged | #160 | GLM |
+| System | Status | Issues |
+|--------|--------|--------|
+| PlayerStats resource | Done | #142 |
+| PlayerController (movement, dash) | Done | #144 |
+| PlayerHealth (HP, iframes, signals) | Done | #145 |
+| PlayerHud (HP bar, dash cooldown) | Done | #146 |
+| PlayerLevel (XP, level-up) | Done | #160 |
 
 ## Enemy System
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| EnemyStats resource | ✅ Merged | #151 | GLM |
-| EnemyBase (chase AI, health, flash) | ✅ Merged | #152 | Qwen |
-| ContactDamage (area damage) | ✅ Merged | #153 | Kimi |
-| EnemySpawner (periodic spawn) | ✅ Merged | #154 | GLM |
-| Enemy group + XP drop | ✅ Merged | #162 | Qwen |
-| Enemy Variants (Bat/Zombie/Skeleton) | ✅ Merged | #177 | GLM |
-| Boss Enemy (charge attack, HP bar) | ✅ Merged | #179 | — |
-| Wave spawner (escalating difficulty) | ✅ Merged | #197 | Qwen |
-| Elite variants (3x HP, 2x XP, glow) | ✅ Merged | #215 | Qwen |
-| Ranged enemy (shoots projectiles) | ✅ Merged | #216 | Kimi |
-| Boss: Necromancer (summons, teleport) | ✅ Merged | #217 | GLM |
-| Enemies: Swarm type (10+ tiny fast) | ✅ Merged | #229 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| EnemyStats resource | Done | #151 |
+| EnemyBase (chase AI, health, flash) | Done | #152 |
+| ContactDamage (area damage) | Done | #153 |
+| EnemySpawner (periodic spawn) | Done | #154 |
+| Enemy group + XP drop | Done | #162 |
+| Enemy Variants (Bat/Zombie/Skeleton) | Done | #177 |
+| Boss Enemy (charge attack, HP bar) | Done | #179 |
+| Wave spawner (escalating difficulty) | Done | #197 |
+| Elite variants (3x HP, 2x XP, glow) | Done | #215 |
+| Ranged enemy (shoots projectiles) | Done | #216 |
+| Boss: Necromancer (summons, teleport) | Done | #217 |
+| Enemies: Swarm type (10+ tiny fast) | Done | #229 |
 
 ## Weapon System
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| WeaponStats resource | ✅ Merged | #157 | Kimi |
-| Projectile (move, hit, pierce) | ✅ Merged | #158 | GLM |
-| WeaponBase (auto-target, fire) | ✅ Merged | #159 | Qwen |
-| Garlic Aura (passive AOE) | ✅ Merged | #180 | GLM |
-| Holy Water (ground pool) | ✅ Merged | #181 | Shepherd |
-| Whip (melee arc) | ✅ Merged | #182 | Kimi |
-| Lightning Ring (orbiting orbs) | ✅ Merged | #193 | — |
-| Cross Boomerang (returning projectile) | ✅ Merged | #194 | — |
-| Fire Bolt (piercing fireball) | ✅ Merged | #199 | GLM |
-| Magic Missile (homing projectile) | ✅ Merged | #200 | — |
-| Axe (arcing thrown weapon) | ✅ Merged | #201 | — |
-| Bible (orbiting books) | ✅ Merged | #202 | — |
-| Knife (short-range stab) | ✅ Merged | #208 | GLM |
-| Runetracer (bouncing projectile) | ✅ Merged | #212 | — |
-| Flamethrower (cone continuous damage) | ✅ Merged | #227 | — |
-| Chain Lightning (arc between enemies) | ✅ Merged | #239 | — |
-| Saw Blade (slow spinning, DOT) | ✅ Merged | #256 | GLM |
-| Summon Familiar (orbiting spirit companion) | ✅ Merged | #261 | — |
-| Boomerang Dagger (returns to player) | 🆕 Queued | #264 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| WeaponStats resource | Done | #157 |
+| Projectile (move, hit, pierce) | Done | #158 |
+| WeaponBase (auto-target, fire) | Done | #159 |
+| Garlic Aura (passive AOE) | Done | #180 |
+| Holy Water (ground pool) | Done | #181 |
+| Whip (melee arc) | Done | #182 |
+| Lightning Ring (orbiting orbs) | Done | #193 |
+| Cross Boomerang (returning projectile) | Done | #194 |
+| Fire Bolt (piercing fireball) | Done | #199 |
+| Magic Missile (homing projectile) | Done | #200 |
+| Axe (arcing thrown weapon) | Done | #201 |
+| Bible (orbiting books) | Done | #202 |
+| Knife (short-range stab) | Done | #208 |
+| Runetracer (bouncing projectile) | Done | #212 |
+| Flamethrower (cone continuous damage) | Done | #227 |
+| Chain Lightning (arc between enemies) | Done | #239 |
+| Saw Blade (slow spinning, DOT) | Done | #256 |
+| Summon Familiar (orbiting spirit companion) | Done | #261 |
+| Boomerang Dagger (returns to player) | Done | #264 |
+| Orbital Shield (rotating projectile shields) | Done | #268 |
 
 ## Upgrade System
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| UpgradeData + EffectType enum | ✅ Merged | #169 | Kimi |
-| UpgradePool (random selection) | ✅ Merged | #170 | GLM |
-| UpgradeUI (card selection screen) | ✅ Merged | #171 | Qwen |
-| UpgradeApplier (apply effects) | ✅ Merged | #172 | Kimi |
+| System | Status | Issues |
+|--------|--------|--------|
+| UpgradeData + EffectType enum | Done | #169 |
+| UpgradePool (random selection) | Done | #170 |
+| UpgradeUI (card selection screen) | Done | #171 |
+| UpgradeApplier (apply effects) | Done | #172 |
 
 ## Game Loop
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| WaveManager + difficulty scaling | ✅ Merged | #161 | GLM |
-| Main scene wiring | ✅ Merged | #167 | Qwen |
-| Game Over screen | ✅ Merged | #176 | Kimi |
-| Title screen | ✅ Merged | #178 | Qwen |
-| Level up (XP threshold → upgrade choice) | ✅ Merged | #192 | — |
-| Integration: all systems wired | ✅ Merged | #206 | — |
-| System: Difficulty scaling | ✅ Merged | #235 | — |
-| System: New Game+ (carry-over passive) | ✅ Merged | #238 | — |
-| Run summary screen (kills/dmg/XP/time) | ✅ Merged | #255 | — |
-| Score multiplier (kill combo → score boost) | ✅ Merged | #263 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| WaveManager + difficulty scaling | Done | #161 |
+| Main scene wiring | Done | #167 |
+| Game Over screen | Done | #176 |
+| Title screen | Done | #178 |
+| Level up (XP threshold to upgrade choice) | Done | #192 |
+| Integration: all systems wired | Done | #206 |
+| System: Difficulty scaling | Done | #235 |
+| System: New Game+ v1 (carry-over passive) | Done | #238 |
+| Run summary screen (kills/dmg/XP/time) | Done | #255 |
+| Score multiplier (kill combo to score boost) | Done | #263 |
+| System: New Game+ v2 (singleton + UI choice) | In Progress | #269 |
 
 ## Passives
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| Health regeneration | ✅ Merged | #198 | — |
-| Armor (flat damage reduction) | ✅ Merged | #203 | — |
-| Movement speed boost | ✅ Merged | #209 | Qwen |
-| Cooldown reduction | ✅ Merged | #213 | — |
-| Luck (gem drop + rare upgrade bias) | ✅ Merged | #214 | — |
-| Thorns (reflect contact damage) | ✅ Merged | #220 | — |
-| Vampirism (heal on kill) | ✅ Merged | #231 | — |
-| Area of Effect boost | ✅ Merged | #257 | — |
-| Critical Hit (chance for 2x damage) | ✅ Merged | #258 | — |
-| Shield (invincibility bubble on hit) | ✅ Merged | #260 | — |
-| Multishot (extra parallel projectiles) | ✅ Merged | #262 | — |
-| Gold Magnet (auto-collect score coins) | 🆕 Queued | #265 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| Health regeneration | Done | #198 |
+| Armor (flat damage reduction) | Done | #203 |
+| Movement speed boost | Done | #209 |
+| Cooldown reduction | Done | #213 |
+| Luck (gem drop + rare upgrade bias) | Done | #214 |
+| Thorns (reflect contact damage) | Done | #220 |
+| Vampirism (heal on kill) | Done | #231 |
+| Area of Effect boost | Done | #257 |
+| Critical Hit (chance for 2x damage) | Done | #258 |
+| Shield (invincibility bubble on hit) | Done | #260 |
+| Multishot (extra parallel projectiles) | Done | #262 |
+| Gold Magnet (auto-collect score coins) | Done | #265 |
 
-## VFX & Polish (Wave 3+)
+## VFX and Polish
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| Enemy death explosion | ✅ Merged | #205 | — |
-| Level-up flash | ✅ Merged | #207 | Kimi |
-| Weapon pickup glow | ✅ Merged | #210 | — |
-| VFX: Trail renderer | ✅ Merged | #232 | — |
-| VFX: Hit freeze (50ms timescale pause) | ✅ Merged | #237 | — |
-| VFX: IFrame flash (sprite flicker) | ✅ Merged | #243 | — |
-| VFX: Screen shake on boss hit | ✅ Merged | #259 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| Enemy death explosion | Done | #205 |
+| Level-up flash | Done | #207 |
+| Weapon pickup glow | Done | #210 |
+| Trail renderer | Done | #232 |
+| Hit freeze v1 | Done | #237 |
+| IFrame flash (sprite flicker) | Done | #243 |
+| Screen shake on boss hit | Done | #259 |
+| Hit freeze v2 (singleton, real-time clock) | In Progress | #271 |
 
-## Map & Camera (Wave 3+)
+## Map and Camera
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| Arena boundaries (invisible walls) | ✅ Merged | #204 | — |
-| Camera smooth zoom (enemy count) | ✅ Merged | #211 | — |
-| Tilemap background (procedural ground) | ✅ Merged | #223 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| Arena boundaries (invisible walls) | Done | #204 |
+| Camera smooth zoom (enemy count) | Done | #211 |
+| Tilemap background (procedural ground) | Done | #223 |
 
-## Testing & Infrastructure
+## UI and Effects
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| GdUnit4 setup | ✅ Merged | #148 | GLM |
-| Headless scene verification | ✅ Merged | #163 | Kimi |
-| Smoke test scene | ✅ Merged | #165 | Kimi |
-| Gameplay simulation test | ✅ Merged | #166 | Qwen |
-| GameplayLogger / transcript | ✅ Merged | #175 | GLM |
-| PlaySession (60s headless transcript) | ✅ Merged | #195 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| Pause menu (ESC toggle) | Done | #183 |
+| Screen shake on damage | Done | #184 |
+| Damage numbers (floating text) | Done | #185, #196 |
+| Audio manager (BGM + SFX) | Done | #186 |
+| Minimap (player + enemy dots) | Done | #191 |
+| Weapon inventory bar (cooldown HUD) | Done | #221 |
+| DPS meter (rolling damage display) | Done | #218 |
+| Bestiary (enemy encyclopedia) | Done | #230 |
+| Kill feed (scrolling kill log) | Done | #240 |
+| Mini boss health bar | Done | #241 |
+| Wave announcement banner v1 | Done | #236 |
+| Damage type indicators (color-coded) | Done | #266 |
+| Enemy health bars (above each enemy) | Done | #267 |
+| Wave announcement banner v2 (state machine) | In Progress | #270 |
 
-## UI & Effects
+## Pickups and Quality of Life
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| Pause menu (ESC toggle) | ✅ Merged | #183 | Kimi |
-| Screen shake on damage | ✅ Merged | #184 | GLM |
-| Damage numbers (floating text) | ✅ Merged | #185, #196 | — |
-| Audio manager (BGM + SFX) | ✅ Merged | #186 | — |
-| Minimap (player + enemy dots) | ✅ Merged | #191 | — |
-| Weapon inventory bar (cooldown HUD) | ✅ Merged | #221 | — |
-| DPS meter (rolling damage display) | ✅ Merged | #218 | — |
-| Bestiary (enemy encyclopedia) | ✅ Merged | #230 | — |
-| UI: Kill feed (scrolling kill log) | ✅ Merged | #240 | — |
-| UI: Mini boss health bar | ✅ Merged | #241 | — |
-| UI: Wave announcement banner | ✅ Merged | #236 | — |
-| UI: Damage type indicators (color-coded) | 🆕 Queued | #266 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| XP gem magnet | Done | #187 |
+| Survival timer HUD | Done | #188 |
+| Kill counter + stats tracking | Done | #189 |
+| High score persistence | Done | #190 |
+| Treasure chests (random weapon/upgrade) | Done | #219 |
+| Magnet item (pull all XP gems) | Done | #242 |
 
-## Pickups & Quality of Life
+## Game Feel
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| XP gem magnet | ✅ Merged | #187 | — |
-| Survival timer HUD | ✅ Merged | #188 | — |
-| Kill counter + stats tracking | ✅ Merged | #189 | — |
-| High score persistence | ✅ Merged | #190 | — |
-| Treasure chests (random weapon/upgrade) | ✅ Merged | #219 | — |
-| System: Magnet item (pull all XP gems) | ✅ Merged | #242 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| Combo counter (kill chain XP multiplier) | Done | #222 |
+| Audio: Hit sound variations (3-4 impacts) | Done | #224 |
 
-## Game Feel (Wave 4+)
+## Advanced Systems
 
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| Combo counter (kill chain XP multiplier) | ✅ Merged | #222 | — |
-| Audio: Hit sound variations (3-4 impacts) | ✅ Merged | #224 | — |
-
-## Advanced Systems (Wave 5+)
-
-| System | Status | Issues | Agent |
-|--------|--------|--------|-------|
-| Achievement tracker (milestones) | ✅ Merged | #225 | — |
-| Map: Destructible props (barrels/crates) | ✅ Merged | #226 | — |
-| Boss: Giant Slime (splits on death) | ✅ Merged | #228 | — |
-| System: Daily challenge seed | ✅ Merged | #233 | — |
-| System: Relic system | ✅ Merged | #234 | — |
+| System | Status | Issues |
+|--------|--------|--------|
+| Achievement tracker (milestones) | Done | #225 |
+| Map: Destructible props (barrels/crates) | Done | #226 |
+| Boss: Giant Slime (splits on death) | Done | #228 |
+| Daily challenge seed | Done | #233 |
+| Relic system | Done | #234 |
 
 ## Addons
 
 | Addon | Status | Issues |
 |-------|--------|--------|
-| Phantom Camera | ⏳ Pending | #149 |
-| GdUnit4 NuGet packages | ✅ Merged | #148 |
+| Phantom Camera | Pending | #149 |
+| GdUnit4 NuGet packages | Done | #148 |
 
 ---
 
@@ -184,10 +190,9 @@ _Last updated: 2026-03-17 (Shepherd run)_
 | Wave | Theme | Done | Active | Total |
 |------|-------|------|--------|-------|
 | Wave 1 | Core systems | 20 | 0 | 20 |
-| Wave 2 | Weapons & upgrades | 18 | 0 | 18 |
-| Wave 3 | Polish & content | 13 | 0 | 13 |
-| Wave 4 | Content & depth | 17 | 0 | 17 |
+| Wave 2 | Weapons and upgrades | 18 | 0 | 18 |
+| Wave 3 | Polish and content | 13 | 0 | 13 |
+| Wave 4 | Content and depth | 17 | 0 | 17 |
 | Wave 5 | Advanced | 9 | 0 | 9 |
-| Wave 6 | Extended passives & weapons | 14 | 0 | 14 |
-| Wave 7 | Final queued batch | 3 | 0 | 3 |
-| Wave 8 | New content | 0 | 3 active | 3 |
+| Wave 6 | Extended passives and weapons | 17 | 0 | 17 |
+| Wave 7 | New feature batch (2026-03-17) | 0 | 3 | 3 |

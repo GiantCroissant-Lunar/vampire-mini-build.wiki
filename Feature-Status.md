@@ -1,18 +1,18 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 3)_
+_Last updated: 2026-03-17 (Shepherd run 4)_
 
 ## Pipeline Status
 
-3 new agent issues created this run: #275, #276, #277. 6 stale branches deleted from private repo (issues 269–274 all closed).
+3 new agent issues created this run: #284 (Necromancy - completed immediately by Qwen), #285 (Lightning Staff), #286 (Momentum). 2 stale branches deleted (issues 282-283 closed). Pipeline has 3 open agent issues: #281, #285, #286.
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #275 | Passive: Haste — temporary speed burst triggered on kill streak | agent |
-| #276 | Weapon: Shockwave — ground-pound radial burst on cooldown | agent |
-| #277 | UI: Heatmap overlay — visualize enemy density with color gradient | agent |
+| #281 | Weapon: Chain Whip -- multi-segment melee sweep arc | agent |
+| #285 | Weapon: Lightning Staff -- piercing beam toward enemy cluster | agent |
+| #286 | Passive: Momentum -- kill streak grants stacking speed boost | agent |
 
 ## Core Gameplay
 
@@ -66,7 +66,10 @@ _Last updated: 2026-03-17 (Shepherd run 3)_
 | Boomerang Dagger (returns to player) | Done | #264 |
 | Orbital Shield (rotating projectile shields) | Done | #268 |
 | Graviton Pulse (AOE pull burst) | Done | #272 |
-| Shockwave (ground-pound radial burst) | Active | #276 |
+| Shockwave (ground-pound radial burst) | Done | #276 |
+| Frost Nova (expanding ice ring) | Done | #278 |
+| Chain Whip (multi-segment melee sweep arc) | Active | #281 |
+| Lightning Staff (piercing electric beam) | Active | #285 |
 
 ## Upgrade System
 
@@ -92,6 +95,7 @@ _Last updated: 2026-03-17 (Shepherd run 3)_
 | Run summary screen (kills/dmg/XP/time) | Done | #255 |
 | Score multiplier (kill combo to score boost) | Done | #263 |
 | System: New Game+ v2 (singleton + UI choice) | Done | #269 |
+| System: Endless Mode (infinite difficulty scaling) | Done | #274 |
 
 ## Passives
 
@@ -110,7 +114,10 @@ _Last updated: 2026-03-17 (Shepherd run 3)_
 | Multishot (extra parallel projectiles) | Done | #262 |
 | Gold Magnet (auto-collect score coins) | Done | #265 |
 | Berserker (damage scales with missing HP) | Done | #273 |
-| Haste (speed burst on kill streak) | Active | #275 |
+| Haste (speed burst on kill streak) | Done | #275 |
+| Dodge Roll (input-triggered roll + iframes) | Done | #282 |
+| Necromancy (slain enemies rise as skeletons) | Done | #284 |
+| Momentum (kill streak stacking speed boost) | Active | #286 |
 
 ## VFX and Polish
 
@@ -151,7 +158,8 @@ _Last updated: 2026-03-17 (Shepherd run 3)_
 | Damage type indicators (color-coded) | Done | #266 |
 | Enemy health bars (above each enemy) | Done | #267 |
 | Wave announcement banner v2 (state machine) | Done | #270 |
-| Heatmap overlay (enemy density visualizer) | Active | #277 |
+| Heatmap overlay (enemy density visualizer) | Done | #277 |
+| UI: Upgrade history log | Done | #280 |
 
 ## Pickups and Quality of Life
 
@@ -170,6 +178,7 @@ _Last updated: 2026-03-17 (Shepherd run 3)_
 |--------|--------|--------|
 | Combo counter (kill chain XP multiplier) | Done | #222 |
 | Audio: Hit sound variations (3-4 impacts) | Done | #224 |
+| System: Kill Streak Tracker (counter + multiplier) | Done | #283 |
 
 ## Advanced Systems
 
@@ -180,10 +189,7 @@ _Last updated: 2026-03-17 (Shepherd run 3)_
 | Boss: Giant Slime (splits on death) | Done | #228 |
 | Daily challenge seed | Done | #233 |
 | Relic system | Done | #234 |
-| Endless Mode (infinite difficulty scaling) | Done | #274 |
-| Weapon: Chain Whip (multi-segment melee arc) | 🆕 Queued | #281 |
-| Passive: Dodge Roll (roll + iframes) | 🆕 Queued | #282 |
-| System: Kill Streak Tracker (counter + multiplier) | 🆕 Queued | #283 |
+| Spell Echo (chance to cast weapon twice) | Done | #279 |
 
 ## Addons
 
@@ -203,7 +209,5 @@ _Last updated: 2026-03-17 (Shepherd run 3)_
 | Wave 3 | Polish and content | 13 | 0 | 13 |
 | Wave 4 | Content and depth | 17 | 0 | 17 |
 | Wave 5 | Advanced | 9 | 0 | 9 |
-| Wave 6 | Extended passives and weapons | 17 | 0 | 17 |
-| Wave 7 | New feature batch (2026-03-17) | 0 | 3 | 3 |
-| Wave 8 | New feature batch (2026-03-17 run 2) | 0 | 3 | 3 |
-| Wave 9 | New feature batch (2026-03-17 run 3) | 0 | 3 | 3 |
+| Wave 6 | Extended passives and weapons | 21 | 0 | 21 |
+| Wave 7 | New feature batches (2026-03-17 runs 1-4) | 6 | 3 | 9 |

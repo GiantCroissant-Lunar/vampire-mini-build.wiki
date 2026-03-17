@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-17 (Shepherd run 10)_
+_Last updated: 2026-03-17 (Shepherd run 11)_
 
 ## Pipeline Status
 
@@ -9,6 +9,8 @@ Shepherd run 7 (2026-03-17): Issue #295 (Mini-map) stuck with agent-retried labe
 Shepherd run 9 (2026-03-17): Pipeline was starved — 0 open agent issues. Issues #304 (Black Hole), #305 (Glass Cannon), #306 (Ghost) all closed and branches deleted (0 commits ahead of main). Created 3 new issues: #308 (System: Prestige mode), #309 (Weapon: Pendulum Blade), #310 (Passive: Cursed Blood). CI healthy — last integration build: success.
 
 Shepherd run 10 (2026-03-17): Issue #310 (Passive: Cursed Blood) found with agent-retried label — 2 agent failures (GLM). Root cause: agents used GetNode(NodePath) passing the type name instead of GetNode(PlayerPath) (the property name), and signal connections missing Callable.From(). Added exact fix comment and re-triggered by cycling agent label. Deleted 3 stale branches (#307, #308, #309 — all closed). Created 2 new issues: #311 (Passive: Adrenaline Rush), #312 (Weapon: Lightning Whip). Pipeline refilled to 3 open agent issues.
+
+Shepherd run 11 (2026-03-17): Pipeline starved (0 open agent issues). CI healthy. Created 3 new Wave 8 issues: #313 (Local leaderboard), #314 (Character select screen), #315 (Ghost Form passive). Pipeline now has 3 open agent issues.
 
 ## Active Issues (Pipeline)
 

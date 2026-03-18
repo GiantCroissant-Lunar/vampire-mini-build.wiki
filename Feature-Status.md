@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-18 (Shepherd run 19)_
+_Last updated: 2026-03-18 (Shepherd run 19b)_
 
 ## Pipeline Status
 
@@ -17,7 +17,7 @@ Shepherd run 13 (2026-03-18): Pipeline was starved (0 open agent issues). Issues
 Shepherd run 14 (2026-03-18): Pipeline starved (0 open agent issues). All prescribed Waves 3-7 backlog exhausted. 8 stale branches deleted from private repo (issues 326-333, all closed). Created 3 new original issues: #334 (Weapon: Boomerang Axe — thrown axe returns to player, damages through), #335 (System: Shrine of Power — map buff interactable with 3 random buffs and cooldown), #336 (Passive: Formation Shield — 3 orbiting shield orbs block enemy projectiles). CI healthy — integration build passing. No stuck/agent-retried issues.
 Shepherd run 17 (2026-03-18): Pipeline starved (0 open agent issues). Issues #337-342 all closed (Toxic Cloud, Curse of Weakness, Spellblade, Void Rift, Overcharge, Altar of Sacrifice). Deleted 6 stale branches from private repo. CI healthy - last integration build: success. Created 3 new Wave 17 issues: #343 (Weapon: Spectral Sword), #344 (Passive: Overclock), #345 (UI: Run Objectives Panel). Pipeline now has 3 open agent issues.
 Shepherd run 18 (2026-03-18): Pipeline starved (0 open agent issues). Issues #343-348 all closed (Spectral Sword, Overclock, Run Objectives Panel, Time Warp, Chain Bomb, Floating Kill Text). Deleted 6 stale branches from private repo (issues #343-348). CI healthy - last integration build: success. Created 3 new issues: #349 (Passive: Shadow Clone - mirror attacks at 50% dmg), #350 (System: Difficulty selector - Easy/Normal/Hard), #351 (Passive: Ricochet - projectile bounce to 2nd enemy). Pipeline now has 3 open agent issues.
-Shepherd run 19 (2026-03-18): Pipeline starved (0 open agent issues). Issues #349 (Shadow Clone), #350 (Difficulty Selector), #351 (Ricochet) all closed. Deleted 3 stale branches from private repo (issues #349-351). CI healthy - last integration build: success. Created 3 new Wave 18 issues: #352 (Weapon: Sniper Beam - instant-hit penetrating laser), #353 (Passive: Leech - HP restore per hit as percentage of damage dealt), #354 (System: Arena Hazard Zones - periodic electrified floor patches damaging enemies). Pipeline now has 3 open agent issues.
+Shepherd run 19 (2026-03-18): Pipeline starved (0 open agent issues). Issues #349 (Shadow Clone), #350 (Difficulty Selector), #351 (Ricochet) all closed. Deleted 3 stale branches from private repo (issues #349-351). CI healthy - last integration build: success. Created 3 new Wave 18 issues: #352 (Weapon: Sniper Beam - instant-hit penetrating laser), #353 (Passive: Leech - HP restore per hit as percentage of damage dealt), #354 (System: Arena Hazard Zones - periodic electrified floor patches damaging enemies). Wave 18 issues were immediately picked up and closed by agents. Re-refilled pipeline with Wave 19: #355 (Weapon: Pulse Cannon - knockback burst), #356 (Passive: Aftershock - kill triggers shockwave), #357 (System: Enemy Freezing Zone - ice slow patch). Pipeline now has 3 open agent issues.
 Shepherd run 15 (2026-03-18): Pipeline starved (0 open agent issues). Issues #334 (Boomerang Axe), #335 (Shrine of Power), #336 (Formation Shield) all closed. Deleted 3 stale branches from private repo. CI healthy - last integration build: success. No stuck/agent-retried issues. Created 3 new Wave 13 issues: #337 (Weapon: Toxic Cloud - area-denial poison cloud), #338 (System: Curse of Weakness - periodic 50pct damage debuff), #339 (Passive: Spellblade - melee hits proc random weapon effect at half damage).
 
 ## Active Issues (Pipeline)
@@ -33,9 +33,12 @@ Shepherd run 15 (2026-03-18): Pipeline starved (0 open agent issues). Issues #33
 | #349 | Passive: Shadow Clone — summons a shadow duplicate that mirrors weapon attacks at 50% damage | done |
 | #350 | System: Difficulty selector — Easy/Normal/Hard mode at run start with enemy stat modifiers | done |
 | #351 | Passive: Ricochet — projectiles bounce to a second nearby enemy on hit | done |
-| #352 | Weapon: Sniper Beam — instant-hit laser that penetrates all enemies in a straight line | agent |
-| #353 | Passive: Leech — each weapon hit restores HP equal to a fraction of damage dealt | agent |
-| #354 | System: Arena Hazard Zones — periodic electrified floor patches that damage enemies | agent |
+| #352 | Weapon: Sniper Beam — instant-hit laser that penetrates all enemies in a straight line | done |
+| #353 | Passive: Leech — each weapon hit restores HP equal to a fraction of damage dealt | done |
+| #354 | System: Arena Hazard Zones — periodic electrified floor patches that damage enemies | done |
+| #355 | Weapon: Pulse Cannon — slow-firing burst that knocks back all nearby enemies on impact | agent |
+| #356 | Passive: Aftershock — killing an enemy triggers a small shockwave that damages nearby enemies | agent |
+| #357 | System: Enemy Freezing Zone — timed ice patch that slows enemies inside to 20% speed | agent |
 
 ## Core Gameplay
 
@@ -265,4 +268,5 @@ Shepherd run 15 (2026-03-18): Pipeline starved (0 open agent issues). Issues #33
 | Wave 15 | Toxic Cloud, Curse of Weakness, Spellblade | 3 | 0 | 3 |
 | Wave 16 | Void Rift, Overcharge, Altar of Sacrifice | 3 | 0 | 3 |
 | Wave 17 | Spectral Sword, Overclock, Run Objectives Panel | 3 | 0 | 3 |
-| Wave 18 | Sniper Beam, Leech, Arena Hazard Zones | 0 | 3 | 3 |
+| Wave 18 | Sniper Beam, Leech, Arena Hazard Zones | 3 | 0 | 3 |
+| Wave 19 | Pulse Cannon, Aftershock, Enemy Freezing Zone | 0 | 3 | 3 |

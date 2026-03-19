@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-18 (Shepherd run 22)_
+_Last updated: 2026-03-19 (Shepherd run 16)_
 
 ## Pipeline Status
 
@@ -17,23 +17,20 @@ Shepherd run 13 (2026-03-18): Pipeline was starved (0 open agent issues). Issues
 Shepherd run 14 (2026-03-18): Pipeline starved (0 open agent issues). All prescribed Waves 3-7 backlog exhausted. 8 stale branches deleted from private repo (issues 326-333, all closed). Created 3 new original issues: #334 (Weapon: Boomerang Axe — thrown axe returns to player, damages through), #335 (System: Shrine of Power — map buff interactable with 3 random buffs and cooldown), #336 (Passive: Formation Shield — 3 orbiting shield orbs block enemy projectiles). CI healthy — integration build passing. No stuck/agent-retried issues.
 Shepherd run 17 (2026-03-18): Pipeline starved (0 open agent issues). Issues #337-342 all closed (Toxic Cloud, Curse of Weakness, Spellblade, Void Rift, Overcharge, Altar of Sacrifice). Deleted 6 stale branches from private repo. CI healthy - last integration build: success. Created 3 new Wave 17 issues: #343 (Weapon: Spectral Sword), #344 (Passive: Overclock), #345 (UI: Run Objectives Panel). Pipeline now has 3 open agent issues.
 Shepherd run 18 (2026-03-18): Pipeline starved (0 open agent issues). Issues #343-348 all closed (Spectral Sword, Overclock, Run Objectives Panel, Time Warp, Chain Bomb, Floating Kill Text). Deleted 6 stale branches from private repo (issues #343-348). CI healthy - last integration build: success. Created 3 new issues: #349 (Passive: Shadow Clone - mirror attacks at 50% dmg), #350 (System: Difficulty selector - Easy/Normal/Hard), #351 (Passive: Ricochet - projectile bounce to 2nd enemy). Pipeline now has 3 open agent issues.
-<<<<<<< HEAD
 Shepherd run 19 (2026-03-18): Pipeline starved (0 open agent issues). Issues #349 (Shadow Clone), #350 (Difficulty Selector), #351 (Ricochet) all closed. Deleted 3 stale branches from private repo (issues #349-351). CI healthy - last integration build: success. Created 3 new Wave 18 issues: #352 (Weapon: Sniper Beam - instant-hit penetrating laser), #353 (Passive: Leech - HP restore per hit as percentage of damage dealt), #354 (System: Arena Hazard Zones - periodic electrified floor patches damaging enemies). Wave 18 issues were immediately picked up and closed by agents. Re-refilled pipeline with Wave 19: #355 (Weapon: Pulse Cannon - knockback burst), #356 (Passive: Aftershock - kill triggers shockwave), #357 (System: Enemy Freezing Zone - ice slow patch). Pipeline now has 3 open agent issues.
 Shepherd run 20 (2026-03-18): Pipeline starved (0 open agent issues). Issues #355 (Pulse Cannon), #356 (Aftershock), #357 (Enemy Freezing Zone) all closed. Deleted 6 stale agent branches from private repo (issues #352-357, all closed). CI healthy — last integration build: success. Created 3 new Wave 20 issues: #358 (Weapon: Shotgun — 5-pellet spread cone toward nearest enemy), #359 (Passive: Magnet Surge — pull all XP gems on screen on cooldown), #360 (VFX: Spawn Flash — white circle burst at enemy spawn position). No stuck/agent-retried issues.
 Shepherd run 21 (2026-03-18): Pipeline starved (0 open agent issues). Issues #358 (Shotgun), #359 (Magnet Surge), #360 (VFX: Spawn Flash) all closed. No stale branches in private repo (only integration/latest and main). CI healthy — last 3 integration builds: success. Created 3 new Wave 21 issues: #361 (System: Off-screen enemy arrows), #362 (Weapon: Summon Skeleton), #363 (Passive: Fortune). Pipeline now has 3 open agent issues.
 Shepherd run 22 (2026-03-18): All 3 open issues (#361, #362, #363) had agent-retried label. Root cause: .nuke/parameters.json pointed to complete-app.sln at repo root but actual .sln is at project/hosts/complete-app/complete-app.sln — fixed in private repo. Each issue had 3 agent failures (under 5 threshold), so re-triggered by remove+re-add agent label. Also created 3 genuinely new issues: #367 (Weapon: Whirlwind — ring AoE spin weapon), #368 (Passive: Mirror Image — decoy that mimics player movement), #369 (System: Random mid-run events — positive/negative modifiers every 3 min). Pipeline now has 6 open agent issues.
-Shepherd run 15 (2026-03-18): Pipeline starved (0 open agent issues). Issues #334 (Boomerang Axe), #335 (Shrine of Power), #336 (Formation Shield) all closed. Deleted 3 stale branches from private repo. CI healthy - last integration build: success. No stuck/agent-retried issues. Created 3 new Wave 13 issues: #337 (Weapon: Toxic Cloud - area-denial poison cloud), #338 (System: Curse of Weakness - periodic 50pct damage debuff), #339 (Passive: Spellblade - melee hits proc random weapon effect at half damage).
+Shepherd run 16 (2026-03-19): Issue #371 (Graviton Star) stuck with agent-retried label — 3 qwen failures, build errors escalating from CS1061 reflection to CS0019 Variant-vs-null comparison. Root cause of latest error: Variant is a value type struct in Godot 4 C# and cannot be compared to null with != operator. Added targeted fix comment; re-triggered by cycling agent label. Deleted 8 stale branches from private repo (issues 361-372, all closed). Created 3 new issues: #373 (Weapon: Holy Water — bottle throw creating damaging puddle), #374 (Passive: Area size boost — scales all area-based weapon radii), #375 (Weapon: Wand — fires projectile at nearest enemy on interval). Pipeline now has 4 open agent issues.
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #361 | System: Off-screen enemy arrows — directional warning indicators at screen edge | agent (re-triggered) |
-| #362 | Weapon: Summon Skeleton — raises a skeleton minion that chases and attacks enemies | agent (re-triggered) |
-| #363 | Passive: Fortune — chance to receive an extra upgrade card on level-up | agent (re-triggered) |
-| #367 | Weapon: Whirlwind — player spins and damages all adjacent enemies in a ring | agent |
-| #368 | Passive: Mirror Image — spawn a short-lived decoy that mimics player movement | agent |
-| #369 | System: Random mid-run events — positive or negative modifiers applied every 3 minutes | agent |
+| #371 | Weapon: Graviton Star — orbiting gravity well (re-triggered, 4th attempt) | agent |
+| #373 | Weapon: Holy Water — thrown bottle creates damaging puddle | agent |
+| #374 | Passive: Area size boost — scales all area-based weapon radii | agent |
+| #375 | Weapon: Wand — fires projectile at nearest enemy on interval | agent |
 
 ## Core Gameplay
 
@@ -266,5 +263,6 @@ Shepherd run 15 (2026-03-18): Pipeline starved (0 open agent issues). Issues #33
 | Wave 18 | Sniper Beam, Leech, Arena Hazard Zones | 3 | 0 | 3 |
 | Wave 19 | Pulse Cannon, Aftershock, Enemy Freezing Zone | 3 | 0 | 3 |
 | Wave 20 | Shotgun, Magnet Surge, Spawn Flash | 3 | 0 | 3 |
-| Wave 21 | Off-screen arrows, Summon Skeleton, Fortune | 0 | 3 | 3 |
-| Wave 22 | Whirlwind, Mirror Image, Mid-run Events | 0 | 3 | 3 |
+| Wave 21 | Off-screen arrows, Summon Skeleton, Fortune | 3 | 0 | 3 |
+| Wave 22 | Whirlwind, Mirror Image, Mid-run Events, UI Pause, Spell Echo | 5 | 0 | 5 |
+| Wave 23 | Graviton Star, Holy Water, Area Boost, Wand | 0 | 4 | 4 |

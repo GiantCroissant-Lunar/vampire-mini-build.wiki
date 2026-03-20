@@ -1,6 +1,6 @@
 # Feature Status
 
-_Last updated: 2026-03-19 (Shepherd run 16)_
+_Last updated: 2026-03-20 (Shepherd run 23)_
 
 ## Pipeline Status
 
@@ -21,16 +21,18 @@ Shepherd run 19 (2026-03-18): Pipeline starved (0 open agent issues). Issues #34
 Shepherd run 20 (2026-03-18): Pipeline starved (0 open agent issues). Issues #355 (Pulse Cannon), #356 (Aftershock), #357 (Enemy Freezing Zone) all closed. Deleted 6 stale agent branches from private repo (issues #352-357, all closed). CI healthy — last integration build: success. Created 3 new Wave 20 issues: #358 (Weapon: Shotgun — 5-pellet spread cone toward nearest enemy), #359 (Passive: Magnet Surge — pull all XP gems on screen on cooldown), #360 (VFX: Spawn Flash — white circle burst at enemy spawn position). No stuck/agent-retried issues.
 Shepherd run 21 (2026-03-18): Pipeline starved (0 open agent issues). Issues #358 (Shotgun), #359 (Magnet Surge), #360 (VFX: Spawn Flash) all closed. No stale branches in private repo (only integration/latest and main). CI healthy — last 3 integration builds: success. Created 3 new Wave 21 issues: #361 (System: Off-screen enemy arrows), #362 (Weapon: Summon Skeleton), #363 (Passive: Fortune). Pipeline now has 3 open agent issues.
 Shepherd run 22 (2026-03-18): All 3 open issues (#361, #362, #363) had agent-retried label. Root cause: .nuke/parameters.json pointed to complete-app.sln at repo root but actual .sln is at project/hosts/complete-app/complete-app.sln — fixed in private repo. Each issue had 3 agent failures (under 5 threshold), so re-triggered by remove+re-add agent label. Also created 3 genuinely new issues: #367 (Weapon: Whirlwind — ring AoE spin weapon), #368 (Passive: Mirror Image — decoy that mimics player movement), #369 (System: Random mid-run events — positive/negative modifiers every 3 min). Pipeline now has 6 open agent issues.
+Shepherd run 23 (2026-03-20): Issue #428 (Passive Evolution Combos) was stuck with agent-retried label — 2 agent failures (qwen produced no changes, glm retry queued). Root cause: issue body too vague, referenced files that may not exist (WeaponCodexPanel.cs). Rewrote issue body with fully concrete PassiveEvolution.cs static registry spec (mirror of WeaponEvolution.cs pattern), 6 explicit recipes, order-independent key logic, and all pitfalls. Re-triggered by cycling agent label. Created 3 new issues: #431 (Weapon: Flamethrower — cone continuous fire), #432 (UI: Weapon Codex screen), #433 (VFX: Evolution notification banner). Pipeline now has 4 open agent issues. CI healthy — last 3 integration builds: success. No stale branches (only integration/latest and main on private repo).
+
 Shepherd run 16 (2026-03-19): Issue #371 (Graviton Star) stuck with agent-retried label — 3 qwen failures, build errors escalating from CS1061 reflection to CS0019 Variant-vs-null comparison. Root cause of latest error: Variant is a value type struct in Godot 4 C# and cannot be compared to null with != operator. Added targeted fix comment; re-triggered by cycling agent label. Deleted 8 stale branches from private repo (issues 361-372, all closed). Created 3 new issues: #373 (Weapon: Holy Water — bottle throw creating damaging puddle), #374 (Passive: Area size boost — scales all area-based weapon radii), #375 (Weapon: Wand — fires projectile at nearest enemy on interval). Pipeline now has 4 open agent issues.
 
 ## Active Issues (Pipeline)
 
 | # | Title | Label |
 |---|-------|-------|
-| #371 | Weapon: Graviton Star — orbiting gravity well (re-triggered, 4th attempt) | agent |
-| #373 | Weapon: Holy Water — thrown bottle creates damaging puddle | agent |
-| #374 | Passive: Area size boost — scales all area-based weapon radii | agent |
-| #375 | Weapon: Wand — fires projectile at nearest enemy on interval | agent |
+| #428 | Passive evolution combos — PassiveEvolution registry (re-triggered, refined) | agent |
+| #431 | Weapon: Flamethrower — cone-shaped continuous fire damage | agent |
+| #432 | UI: Weapon Codex screen — catalog all weapons with stats and evolution paths | agent |
+| #433 | VFX: Evolution notification banner — popup when evolution triggers | agent |
 
 ## Core Gameplay
 
